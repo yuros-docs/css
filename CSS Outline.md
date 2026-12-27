@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-27T23:00:00+07:00
 title: CSS Outline (Outline style, width, color, shorthand, dan offset)
 group: 3C
 sorts: 1
