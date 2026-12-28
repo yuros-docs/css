@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00+07:00
 title: "CSS Margins"
 group: "CSS"
-sorts: 1
+sorts: 11
 terms: "programing"
 owner: Wafa Azizah
 description: "Penjelasan margin dan margin collapse di CSS"
