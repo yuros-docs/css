@@ -2,8 +2,8 @@
 date: 2026-12-27
 title: "CSS Z-Index"
 group: "CSS"
-sorts: 2
-terms: "programing"
+sorts: 31
+terms: "Web Technology"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang cara mengatur urutan elemen yang saling bertumpuk menggunakan z-index."
 ---
