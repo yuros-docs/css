@@ -2,8 +2,8 @@
 date: 2026-12-27
 title: "CSS Position"
 group: "CSS"
-sorts: 1
-terms: "programing"
+sorts: 29
+terms: "Web Technology"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang penggunaan position untuk mengatur letak elemen pada halaman web."
 ---
