@@ -2,7 +2,7 @@
 date: 2026-12-28T08:21:00+07:00
 title: "CSS Responsive (Bagian 1) : RWD Intro"
 group: CSS
-sorts: 1
+sorts: 97
 terms: "programing"
 owner: Aulia Destyanazta Khairunnisa
 description: "RWD Intro(Responsive Web Design) sebuah tehnik agar tampilan web otomatis rapih di berbagai ukuran layar
