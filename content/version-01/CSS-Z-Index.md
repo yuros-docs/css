@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Z-Index"
 group: "CSS"
 sorts: 31
-terms: "Web Technology"
+terms: "stylesheet language"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang cara mengatur urutan elemen yang saling bertumpuk menggunakan z-index."
 ---
