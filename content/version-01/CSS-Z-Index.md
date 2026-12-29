@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00 +0700
+date: 2026-12-24T09:00:00+07:00
 title: "CSS Z-Index"
 group: "CSS"
 sorts: 31
@@ -308,7 +308,7 @@ Melihat urutan tampilan dua elemen yang bertumpuk ketika tidak diberi `z-index`.
 | Jenis animasi (*animation type*) | Bilangan bulat (*integer*). |
 | Konteks penumpukan (*stacking context*) | Nilai `z-index` tertentu dapat membentuk konteks penumpukan baru. |
 
-## Compatibility
+## Compability
 
 Properti `z-index` didukung oleh browser modern seperti Google Chrome, Mozilla Firefox, Microsoft Edge, dan Safari. Hasilnya dapat dipengaruhi oleh *stacking context* dan jenis layout yang digunakan.
 
