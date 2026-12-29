@@ -293,7 +293,7 @@ Melihat urutan tampilan dua elemen yang bertumpuk ketika tidak diberi `z-index`.
 - Urutan HTML dapat memengaruhi tampilan ketika nilai `z-index` tidak ditentukan.
 - *Stacking context* dapat memengaruhi perbandingan nilai `z-index`.
 
-## Specification
+## Spesifications
 
 | Aspek | Keterangan |
 | --- | --- |
