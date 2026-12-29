@@ -2,7 +2,7 @@
 date: 2026-12-28T20:38:00+07:00
 title: "CSS Icons"
 group: "CSS"
-sorts: 21
+sorts: 21 22 23 24
 terms: "programing"
 owner: Alisa Andini Berliana Fitri
 description: "Adding icons to HTML pages with Font Awesome, Bootstrap, and Google Icons"
@@ -192,4 +192,4 @@ Ikon di dalam tombol (Google Icons)
 | CSS | Ukuran, warna, dan bayangan ikon dapat dikustomisasi |
 
 ## Reference
-CSS icons. (n.d.). Www.W3schools.Com. Retrieved December 29, 2026, from https://www.w3schools.com/css/css_icons.asp
+W3Schools. (nd). Ikon CSS: Font Awesome . W3Schools. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/css/css_icons.asp
