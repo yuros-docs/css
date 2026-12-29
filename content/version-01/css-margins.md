@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "CSS Margins"
 group: "CSS"
 sorts: 11
-terms: "margins, margin collapse"
+terms: "Style Sheet Language"
 owner: Wafa Azizah
 description: "Penjelasan margin dan margin collapse di CSS"
 ---
