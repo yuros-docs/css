@@ -43,21 +43,96 @@ Conain of example of code
 
 ###  Contoh Kode 3
 
-h1 {
-    color: blue;
-}
+Menulis semua aturan CSS di dalam tag `<style>` pada bagian `<head>` tanpa file `.css` tambahan.
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh 2 - Internal CSS</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #ecfdf5;
+      padding: 32px;
+    }
+    .kartu {
+      max-width: 620px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-left: 6px solid #059669;
+      padding: 24px;
+      border-radius: 12px;
+    }
+    h1 {
+      color: #065f46;
+      margin-top: 0;
+    }
+    p {
+      color: #334155;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="kartu">
+    <h1>Contoh 2: Internal CSS</h1>
+    <p>Semua aturan gaya pada halaman ini ditulis di dalam tag &lt;style&gt; pada bagian &lt;head&gt;.</p>
+  </div>
+</body>
+</html>
 
 ###  Contoh kode 4
 
-.judul {
-    color: blue;
-    font-size: 28px;
+Menulis CSS di file `style_external.css`, lalu menghubungkannya ke halaman HTML lewat tag `<link>`.
+
+File `style_external.css`:
+```css
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2ff;
+  color: #1e293b;
+  padding: 32px;
 }
 
-#paragraf {
-    color: green;
-    font-size: 18px;
+.kotak {
+  max-width: 620px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border-left: 6px solid #3730a3;
 }
+
+h1 {
+  color: #3730a3;
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.6;
+  color: #334155;
+}
+```
+
+File `01_external_css.html`:
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh 1 - External CSS</title>
+  <link rel="stylesheet" href="style_external.css">
+</head>
+<body>
+  <div class="kotak">
+    <h1>Contoh 1: External CSS</h1>
+    <p>Tampilan halaman ini diatur sepenuhnya melalui file style_external.css.</p>
+  </div>
+</body>
+</html>
+
 
 ###  code snipet 5
 
