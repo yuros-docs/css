@@ -106,6 +106,7 @@ center {
 }
 ```
 ## Privacy and Security 
+CSS Injection & Data Exfiltration: Jika aplikasi mengizinkan pengguna mengatur nilai perataan tata letak kustom (custom themes/widgets) tanpa validasi allowlist, injeksi CSS dapat dimanfaatkan untuk menyisipkan selektor atribut atau URL tracking guna mencuri data sensitif.
 
 ## Technical Summary
 - Align-items :	Mengatur perataan bawaan untuk semua item anak.
@@ -116,8 +117,6 @@ center {
 - Modul Tata Letak Kotak Fleksibel CSS Level 1
   
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
-Align Items : 
 | Versi | Dukungan | Keterangan|
 | ----------- | ----------- | ----------- |
 | Edge 20 | Didukung  | Align Items didukung Edge sejak versi tersebut |
@@ -125,6 +124,6 @@ Align Items :
 
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-- W3schools. (n.d.). CSS_Align. Retrieved December 29,2026, from https://www.w3schools.com/css/css_align.asp
-- DeveloperMozilla. (n.d.). CSS_Align. Retrieved December 29,2026, from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-items
+
+- W3schools. (2026). CSS_Align. https://www.w3schools.com/css/css_align.asp
+- DeveloperMozilla. (2026). CSS_Align. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-items
