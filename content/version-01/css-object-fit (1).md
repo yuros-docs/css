@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "CSS object fit"
 group: "CSS"
 sorts: 1
-terms: "programing"
+terms: "markup language"
 owner: Laras Kinanthi Annanto
 description: "Mengatur cara gambar atau video menyesuaikan ukuran wadah"
 ---
