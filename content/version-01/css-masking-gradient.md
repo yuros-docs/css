@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "CSS Making Gradients"
 group: "CSS Advanced"
 sorts: 1
-terms: "markup language"
+terms: "stylesheet language"
 owner: Laras Kinanthi Annanto
 description: "Menggunakan CSS gradient sebagai lapisan mask"
 ---
