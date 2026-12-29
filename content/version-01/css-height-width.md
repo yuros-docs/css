@@ -3,7 +3,7 @@ date: 2026-12-27 20:05:00 +0700
 title: css-height-width
 group: css
 sorts: 14
-terms: programming
+terms: markup language
 owner: Anggita Nur Azzahra
 description: Dokumentasi properti height dan width di CSS
 ---
