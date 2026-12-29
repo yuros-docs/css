@@ -2,7 +2,7 @@
 date: 2026-12-28T20:38:00+07:00
 title: "CSS Icons"
 group: "CSS"
-sorts: 21 22 23 24
+sorts: 21
 terms: "programing"
 owner: Alisa Andini Berliana Fitri
 description: "Adding icons to HTML pages with Font Awesome, Bootstrap, and Google Icons"
