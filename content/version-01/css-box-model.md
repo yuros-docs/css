@@ -3,7 +3,7 @@ date: 2026-12-27 21:01:00 +0700
 title: css-box-model
 group: css
 sorts: 15
-terms: programming
+terms: markup language 
 owner: Anggita Nur Azzahra
 description: Dokumentasi konsep CSS Box Model, perhitungan ukuran total, dan contoh penerapan
 ---
