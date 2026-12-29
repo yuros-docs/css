@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Menu yang muncul saat ditunjuk"
 ---
 
 ## General
@@ -58,11 +58,12 @@ Pembungkus menjadi acuan posisi, lalu :hover mengubah display isi dari none menj
 CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Compability
-Posisi dan display didukung semua browser moderrn
+
+| Fitur | Dukungan |
+|-------|----------|
+| Posisi dan display | didukung semua browser moderrn |
 
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). CSS dropdowns. https://www.w3schools.com/css/css_dropdowns.asp
-
-
