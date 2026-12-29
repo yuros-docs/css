@@ -1,25 +1,24 @@
 ---
-date: 2026-12-28
-title: Grid 12-column layout
+date: 2026-12-28T09:00:00+07:00
+title: "Grid 12-column layout"
 group: CSS
-sorts: 2
-terms: programming
+sorts: 94
+terms: "programming"
 owner: Naura Tsabita
-description: menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid 12-column layout
+description: "menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid 12-column layout"
 ---
 
-# General
-## Definisi
+## General
 didalam CSS Grid terdapat grid 12-column layout yang di mana adalah cara menyusun tampilan website dengan membagi halaman menjadi dua belas bagian yang saman lebarnya. susunan ini membantu menata beragam bagian website, termasuk menu navigasi, konten utama, sidebar, dan footer.
 
 jumlah dua belas kolom tersebut bisa diatur berdasarkan keperluan, contohnya enam kolom untuk setengah halaman, empat kolom untuk sepertiga halaman, atau tiga kolom untuk seperempat halaman. tata letak ini juga bisa dirancang agar responsif dengan media queries sehingga tampilan website dapat menyesuaikan ukuran laya komputer, tablet, maupun smartphone.
 
-## Manfaat penggunaan
+### Manfaat penggunaan
 - **Fleksifibilitas** memudahkan pembagian ruang halaman menjadi beberapa ukuran kkolom sesuai kebutuhan desain.
 - **Responsif** mempermudah dalam penyesuaian susunan halaman situs web mengikuti ukuran layar perangkat.
 - **Efisiensi** dapat mempercepat pembuatan tampilan situs web karena susunan kolomnya telah memiliki pola yang benar.
 
-# Attribute
+## Attribute
 1. **display: grid** dapat mengubah elemen menjadi wadah grid sehingga elemen do dalamanya dapat disusun menggunakan sistem grid.
 2. **grid-template-columns ** untuk menentukan  banyaknya kolom dalam wadah grid beserta ukuran masing-masing kolom.
 3. **repeat()** dapat digunakan untuk membuat  pola ukuran kolom berulang sebanyak jumlah yang telah ditetapkan.
@@ -31,8 +30,9 @@ jumlah dua belas kolom tersebut bisa diatur berdasarkan keperluan, contohnya ena
 9. **@media** digunakan untuk mengatur penyesuaian tampilan sesuai keadaan tertentu, misalnya ukuran lebar layar perangkat.
 10. **min-width** untuk menetapkan ukuran lebar layar terkecil yang diperlukan agar aturan media queries mulai berlaku.
 
-# Contoh
-## Membuat grid dengan 12 kolom
+## Example
+
+### code snipet 1
 ```
 <!DOCTYPE html>
 <html>
@@ -66,7 +66,7 @@ jumlah dua belas kolom tersebut bisa diatur berdasarkan keperluan, contohnya ena
 
 pada kode diatas membagi halaman menjadi 12 kolom dengan ukuran yang sama. setiap kotak menggunakan 4 kolom, sehingga ketiga kotak bisa tersusun sejajar dalam satu baris.
 
-## Menggunakan item grid nama
+### code snipet 2
 ```
 <!DOCTYPE html>
 <html>
@@ -110,7 +110,7 @@ pada kode diatas membagi halaman menjadi 12 kolom dengan ukuran yang sama. setia
 ```
 pada kode ini setiap garis yang menjadi awal kolom memiliki nama tersendiri. Nama itu berfungsi untuk menetapkan letak elemen. Bagian header dan footer membentang di semua kolom, sementara konten utama berawal pada garis kolom ketiga lalu menempati 8 kolom.
 
-## Mengatur lebar dan posisi elemen
+###  code snipet 3
 ```
 <!DOCTYPE html>
 <html>
@@ -147,7 +147,7 @@ pada kode ini setiap garis yang menjadi awal kolom memiliki nama tersendiri. Nam
 ```
 pada kode ini halaman dibagi menjadi dua area, yakni bagian navigasi dan bagian artikel. Navigasi menempati 3 kolom, sementara artikel mengisi 9 kolom dan mulai pada kolom keempat.
 
-## Membuat tampilan responsif dengan media queries
+### code snipet 4
 ```
 <!DOCTYPE html>
 <html>
@@ -201,7 +201,7 @@ pada kode ini halaman dibagi menjadi dua area, yakni bagian navigasi dan bagian 
 ```
 kode diatas menjelaskan bahwa Di layar berukuran kecil, menu dan artikel memenuhi seluruh 12 kolom sehingga posisinya bertumpuk. Saat lebar layar mencapai 576 piksel, keduanya mulai ditata berdampingan. pada layar dengan lebar setidaknya 768 piksel, lebar menu dan artikel diatur ulang agar artikel memiliki ruang yang lebih besar.
 
-## Membuat tata lekat website dengan tiga bagian
+### code snipet 5
 ```
 <!DOCTYPE html>
 <html>
@@ -268,13 +268,20 @@ kode diatas menjelaskan bahwa Di layar berukuran kecil, menu dan artikel memenuh
 ```
 kode tersebut Menyusun halaman ke dalam tiga area, yakni menu navigasi, isi utama, serta panel samping. Di layar berukuran kecil, seluruh area tersusun satu demi satu. Seiring layar menjadi lebih lebar, masing-masing area mulai mengisi kolom tersendiri. Pada layar desktop, menu navigasi menempati 2 kolom, isi utama menggunakan 8 kolom, sedangkan panel samping mengisi 2 kolom.
 
-# Keamanan dan privasi
+## Security and Privacy
+
 dalam bagian CSS ini dapat digunakan untuk mengatur  susunan serta letak berbagai elemen di halaman situs web. bagian tersebut tidak mengakses, menghimpun, maupun menyimpan informasi pribadi milik pengguna secara langsung.
 
-# Ringkasan teknis
+## Technical Summary
+
 Dalam CSS 12-Column Grid Layout, laman web dipecah menjadi 12 kolom untuk mengatur letak dan dimensi tiap elemen. Tata letak tersebut diatur memakai `grid-template-columns` dan `grid-column`. media queries juga dapat diterapkan supaya susunan laman mengikuti ukuran layar, baik pada komputer maupun ponsel pintar.
 
-# Kompatibilitas
+## Spesifications
+
+CSS 12-Column Grid menggunakan 12 kolom untuk mengatur tata letak halaman. Setiap elemen dapat menempati beberapa kolom sesuai kebutuhan agar tampilan lebih teratur.
+
+## Compability
+
 di dukung di 
 - Google Chrome
 - Mozilla Firefox
@@ -282,5 +289,6 @@ di dukung di
 - Safari
 - opera
 
-# Refrensi
+## Reference
+
 - W3Schools. (n.d.). *CSS 12-column grid layout*. https://www.w3schools.com/css/css_grid_12column.asp
