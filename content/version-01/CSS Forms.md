@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00 +0700
 title: CSS Forms
 group: CSS
 sorts: 46
-terms: Framework
+terms: Markup language
 owner: Arleska Nur Aprily
 description: Cara menghias form HTML dengan CSS beserta contoh.
 ---
