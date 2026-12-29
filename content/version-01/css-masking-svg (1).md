@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "CSS Making SVG"
 group: "CSS Advanced"
 sorts: 8
-terms: "programMing"
+terms: "markup language"
 owner: Laras Kinanthi Annanto
 description: "Menggunakan elemen SVG mask untuk membentuk gambar"
 ---
