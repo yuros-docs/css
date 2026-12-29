@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T23:00:00+07:00
+date: 2026-12-24T09:00:00+07:00
 title: CSS Outline (Outline style, width, color, shorthand, dan offset)
 group: CSS
 sorts: 17
@@ -48,7 +48,7 @@ Urutan penulisan nilai tersebut dapat disesuaikan.
 - `outline-offset`
 
 ## Example
-##  code snipet 1
+### code snipet 1
 CSS Outline Style
 ```css
 <!DOCTYPE html>
@@ -83,7 +83,7 @@ p.groove {outline-style: groove;}
 ### **Penjelasan**
 Kode tersebut memberikan lima gaya outline berwarna ungu pada paragraf, yaitu titik-titik (dotted), putus-putus (dashed), garis utuh (solid), garis ganda (double), dan efek alur (groove). Properti padding: 5px memberikan jarak antara teks dan tepi elemen.
 
-##  code snipet 2
+### code snipet 2
 CSS Outline Width
 ```css
 <!DOCTYPE html>
@@ -128,7 +128,7 @@ p.custom {
 ### **Penjelasan**
 Kode tersebut mengatur ketebalan outline berwarna oranye pada empat paragraf, yaitu thin (tipis), medium (sedang), thick (tebal), dan ukuran tertentu 7px.
 
-##  code snipet 3
+### code snipet 3
 CSSOutline Color
 ```css
 <!DOCTYPE html>
@@ -177,7 +177,7 @@ p.hsl {
 ### **Penjelasan**
 Kode tersebut memberikan warna outline dengan empat cara, yaitu nama warna (purple), HEX (#ff8800), RGB (teal), dan HSL (pink). Properti border membuat garis tepi abu-abu di bagian dalam outline.
 
-##  code snipet 4
+### code snipet 4
 CSS Outline Shorthand
 ```css
 <!DOCTYPE html>
@@ -209,7 +209,7 @@ p.fourth {outline: thick groove orange;}
 ### **Penjelasan**
 Kode tersebut mengatur outline dengan satu properti outline. Contoh pertama hanya berisi gaya garis, contoh kedua berisi gaya dan warna, sedangkan contoh ketiga dan keempat berisi ketebalan, gaya, dan warna.
 
-##  code snipet 5
+### code snipet 5
 CSS Outline Offset
 ```css
 <!DOCTYPE html>
@@ -248,7 +248,11 @@ Tidak ada ringkasan teknis khusus untuk materi CSS Outline ini.
 Tidak terdapat spesifikasi khusus pada CSS outline.
 
 ## Compability
-CSS Outline dapat digunakan pada browser modern seperti Google Chrome, Microsoft Edge, Mozilla Firefox, dan Safari. Properti outline dan outline-offset didukung oleh browser tersebut tanpa memerlukan alat tambahan. Namun, nilai invert pada outline-color tidak didukung oleh browser modern, sehingga sebaiknya menggunakan warna lain.
+| Fitur | Chrome | Edge | Firefox | Safari | Keterangan |
+|---|---|---|---|---|---|
+| `outline` | Ya | Ya | Ya | Ya | Tanpa alat tambahan |
+| `outline-offset` | Ya | Ya | Ya | Ya | Tanpa alat tambahan |
+| `outline-color: invert` | Tidak | Tidak | Tidak | Tidak | Sebaiknya gunakan warna lain |
 
 ## Reference
 W3Schools. (n.d.). CSS outline. https://www.w3schools.com/css/css_outline.asp 
