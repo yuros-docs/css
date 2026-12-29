@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Navigation bar yang tersusun menyamping"
 ---
 
 ## General
@@ -76,12 +76,13 @@ CSS navbar hanya mengatur tampilan. Menyembunyikan link dengan CSS tidak membata
 CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Compability
-flexbox didukung semua browser modern
-`:hover` di layar sentuh perilakunya tidak sama dengan mouse
+
+| Fitur | Dukungan |
+|-------|----------|
+| flexbox | didukung semua browser modern |
+| `:hover` | di layar sentuh perilakunya tidak sama dengan mouse |
 
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
 - ref 1:W3Schools. (n.d.). CSS horizontal navbar. https://www.w3schools.com/css/css_navbar_horizontal.asp
-
-
