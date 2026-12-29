@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Position"
 group: "CSS"
 sorts: 29
-terms: "stylesheet language"
+terms: "Style Sheet Language"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang penggunaan position untuk mengatur letak elemen pada halaman web."
 ---
