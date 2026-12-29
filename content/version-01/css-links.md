@@ -2,7 +2,7 @@
 date: 2026-12-28T20:38:00+07:00
 title: "CSS Links"
 group: "CSS"
-sorts: 26 27 28
+sorts: 26
 terms: "programing"
 owner: Alisa Andini Berliana Fitri
 description: "Styling HTML links with CSS"
@@ -189,3 +189,5 @@ a:hover { font-size: 150%; cursor: pointer; }
 HTML : CSS diterapkan pada elemen link `<a>`
 
 ## Reference
+1. CSS styling links. (n.d.). Www.W3schools.Com. Diakses pada Desember 29, 2026, dari https://www.w3schools.com/css/css_link.asp
+2. CSS link buttons. (2026). W3schools.Com. https://www.w3schools.com/Css/css_link_buttons.asp
