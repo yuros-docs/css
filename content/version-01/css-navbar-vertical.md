@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Navigation bar yang tersusun ke bawah"
 ---
 
 ## General
@@ -75,8 +75,11 @@ Susunan ke bawah terjadi karena `li` adalah elemen blok.
 CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Compability
-`position: fixed`: didukung browser modern, tampilannya di ponsel
-`:hover`: di layar sentuh perilakunya tidak sama dengan mouse
+
+| Fitur | Dukungan |
+|-------|----------|
+| `position: fixed`: | didukung browser modern, tampilannya di ponsel |
+| `:hover` | : di layar sentuh perilakunya tidak sama dengan mouse |
 
 ### Reference
 list of reference for documentation compilation, Use APA Style of citation
