@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Dasar membuat navigation bar"
 ---
 
 ## General
@@ -77,11 +77,11 @@ dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Compability
 
-properti dasar di atas didukung oleh semua browser modern
+| Fitur | Dukungan |
+|-------|----------|
+| properti dasar di atas | didukung oleh semua browser modern |
 
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). *CSS navigation bars*. (https://www.w3schools.com/css/css_navbar.asp)
-
-
