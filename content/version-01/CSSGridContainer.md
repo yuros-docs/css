@@ -1,32 +1,16 @@
 ---
-date: 2026-12-28
-title: CSS Grid Kontainer (Tracks, Gaps, Align)
+date: 2026-12-28T09:00:00+07:00
+title: "CSS Grid Kontainer (Tracks, Gaps, Align)"
 group: CSS
-sorts: 2
-terms: programming
+sorts: 92
+terms: "programming"
 owner: Naura Tsabita
-description: menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid tentang Grid kontainer yang didalam nya terdapat Tracks, Gaps, Align.
+description: "menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid tentang Grid kontainer yang didalam nya terdapat Tracks, Gaps, Align."
 ---
-# General
-## Definisi CSS Kontainer Grid
-Kontainer gridmerupakan elemen yang digunakan sebagai tempat untuk menyusun beberapa elemen dalam bentuk baris dan kolom. elemn yang berada tepat di dalam kontainer grid secara otomatis disebeut Grid Items.
+## General
+CSS Grid Container merupakan elemen yang berfungsi sebagai wadah untuk menyusun elemen lain dalam bentuk baris dan kolom. Untuk mengaktifkan sistem grid, digunakan display: grid atau display: inline-grid. Pengaturan ukuran kolom dan baris menggunakan grid-template-columns dan grid-template-rows, sedangkan jarak antarbaris dan kolom diatur dengan gap. Posisi keseluruhan grid dalam kontainer dapat diatur menggunakan justify-content dan align-content.
 
-agar sebuah elemen bisa menggunakan sistem grid, bagian `display` harus diberi nilai `grid` atau `inline-grid`. keduanya memiliki fungsi yang sama untuk membuat kontainer grid, tetapi cara tampilannya sedikit berbeda.
-
-## Jenis pengaturan yang bisa digunakan
-- `display: grid` untuk membuat wadah grid dengan tampilan block, sehingga biasanya mengambil ruang sepanjang baris.
-- -`display: inline-grid` untuk membuat wadah grid dengan tampilan inline, sehingga bisa berada sejajar dengan elemen lainnya.
-
-## Definisi CSS jalur grid
-jalur grid merupakan bagian yang mengatur jumlah dan ukuran baris serta kolom pada Grid. Pengaturan kolom menggunakan grid-template-columns, sedangkan baris menggunakan grid-template-rows. Ukurannya dapat ditentukan dengan px, %, fr, dan auto.
-
-## Definii CSS  celah kisi
-celah kisi adalah pengaturan jarak antara baris dan kolom agar elemen tidak saling berdempatan. `column-gap` digunakan untuk antar kolom, `row-gap` untuk jarak antar baris, dan `gap` untuk mengatur keduanya sekaligus.
-
-## Definisi Penyelarasan grid
-penyelarasan grid dapat kita artikan sebagai pengaturan posisi keseluruhan isi Grid di dalam container. `justify-content` digunakan untuk mengatur posisi horizontal, sedangkan `align-content` untuk posisi vertikal. Kedua pengaturan tersebut juga dapat digabung menggunakan `place-content`.
-
-# Attribute
+## Attribute
 1. **justify-content** untuk mengatur posisi keseluruhan isi grid secara horizontal.
 2. **align-content** untuk mengatur posisi keseluruhan isi grid secara vertikal.
 3. **place-content** dapat digunakan untuk mengatur posisi horizontal dan vertikal.
@@ -37,8 +21,9 @@ penyelarasan grid dapat kita artikan sebagai pengaturan posisi keseluruhan isi G
 8. **space-around** untuk memberikan ruang di sekitar setiap elemen.
 9. **space-evenly** untuk memberikan jarak yang sama di antara elemen dan bagian tepi kontainer.
 
-# Contoh
-## Membuat item memenuhi dua kolom
+## Example
+
+### code snipet 1
 ```
 <!DOCTYPE html>
 <html>
@@ -77,7 +62,7 @@ penyelarasan grid dapat kita artikan sebagai pengaturan posisi keseluruhan isi G
 
 pada kode tersebut menggunakan grid-column: 1 / span 2 agar item Buku Sejarah menempati dua kolom sekaligus. Dengan begitu, ukurannya menjadi lebih lebar dibandingkan item lainnya.
 
-## Membuat item memenuhi dua baris
+### code snipet 2
 ```
 <!DOCTYPE html>
 <html>
@@ -117,7 +102,7 @@ pada kode tersebut menggunakan grid-column: 1 / span 2 agar item Buku Sejarah me
 
 kode ini menggunakan Properti `grid-row: 1 / span 2` digunakan agar item Surat Masuk menempati dua baris. Hasilnya, kotak tersebut terlihat lebih tinggi daripada item lainnya.
 
-## Memberikan nama pada grid Item
+### code snipet 3
 ```
 <!DOCTYPE html>
 <html>
@@ -171,7 +156,7 @@ kode ini menggunakan Properti `grid-row: 1 / span 2` digunakan agar item Surat M
 
 kode tersebut setiap item diberi nama menggunakan `grid-area`. Nama tersebut kemudian digunakan pada `grid-template-areas` untuk menentukan posisi setiap bagian halaman.
 
-## Mengatur urutann tampilan grid item
+### code snipet 4
 ```
 <!DOCTYPE html>
 <html>
@@ -216,7 +201,7 @@ kode tersebut setiap item diberi nama menggunakan `grid-area`. Nama tersebut kem
 
 kode ini menggunakan properti `order` digunakan untuk mengubah urutan tampilan item.
 
-## Mengatur posisi dan ukuran item sekaligus
+### code snipet 5
 ```
 <!DOCTYPE html>
 <html>
@@ -256,13 +241,20 @@ kode ini menggunakan properti `order` digunakan untuk mengubah urutan tampilan i
 
 pada kode tersebut menggunakan `grid-area` untuk menentukan posisi awal item serta jumlah baris dan kolom yang ditempatinya. Hasilnya, bagian Pengumuman memiliki ukuran lebih besar daripada item lainnya.
 
-# Keamanan dan privasi
+## Security and Privacy
+
 kontainer grid hanya mengatur letak dan susunan elemen pada halaman web, jadi tidak digunakan untuk mengambil atau menyimpan data pribadi pengguna. Walaupun ada elemen yang disembunyikan melalui CSS, informasi di dalamnya masih bisa dilihat melalui kode halaman. Karena itu, CSS Grid tidak bisa digunakan untuk melindungi data pribadi.
 
-# ringkasan teknis
-Ukuran setiap kolom dan baris bisa diatur menggunakan grid-template-columns dan grid-template-rows. Selain itu, jarak antar elemen dapat diatur dengan gap, sedangkan posisi susunan Grid bisa disesuaikan menggunakan justify-content, align-content, dan place-content
+## Technical Summary
 
-# kompatibilitas
+Ukuran setiap kolom dan baris bisa diatur menggunakan grid-template-columns dan grid-template-rows. Selain itu, jarak antar elemen dapat diatur dengan gap, sedangkan posisi susunan Grid bisa disesuaikan menggunakan justify-content, align-content, dan place-content.
+
+## Spesifications
+
+CSS Grid Container memiliki spesifikasi teknis dalam mengatur baris, kolom, jarak, dan posisi elemen agar tata letak halaman lebih teratur sesuai kebutuhan.
+
+##  Compability
+
 dapat digunakan di
 - Google Chrome
 - Mozilla Firefox
@@ -270,7 +262,8 @@ dapat digunakan di
 - Safari
 - Opera
 
-# Refrensi
+## Reference
+
 - W3Schools. (n.d.). *CSS grid container*. https://www.w3schools.com/css/css_grid_container.asp
 - W3Schools. (n.d.). *CSS grid tracks*. https://www.w3schools.com/css/css_grid_tracks.asp
 - W3Schools. (n.d.). *CSS grid gaps*. https://www.w3schools.com/css/css_grid_gap.asp
