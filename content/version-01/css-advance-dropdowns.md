@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
-description: "content description"
+description: "Variasi dropdown lanjutan"
 ---
 
 ## General
@@ -88,8 +88,10 @@ CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Compability
 
-flexbox didukung semua browser modern
-`:hover` di layar sentuh tidak sama perilakunya dengan mouse
+| Fitur | Dukungan |
+|-------|----------|
+| flexbox | didukung semua browser modern |
+| `:hover` | di layar sentuh tidak sama perilakunya dengan mouse |
 
 ## Reference
 
