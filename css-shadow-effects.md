@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "CSS Shadow Effects"
 group: "CSS"
 sorts: 187
-terms: "programing"
+terms: "programming"
 owner: Dimas Adikara Syamsuddin
 description: "Penjelasan dan contoh dari CSS Shadow Effects."
 ---
