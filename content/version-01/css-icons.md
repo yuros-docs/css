@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: CSS Icons
-group: CSS
+date: 2026-12-28T20:38:00+07:00
+title: "CSS Icons"
+group: "CSS"
 sorts: 21
-terms: stylesheet
+terms: "stylesheet"
 owner: Alisa Andini Berliana Fitri
-description: Adding icons to HTML pages with Font Awesome, Bootstrap, and Google Icons
+description: "Adding icons to HTML pages with Font Awesome, Bootstrap, and Google Icons"
 ---
 
 ## General
