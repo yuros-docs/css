@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 12:00:00 +0700
+date: 2026-12-24T09:00:00 +0700
 title: "CSS Z-Index"
 group: "CSS"
 sorts: 31
