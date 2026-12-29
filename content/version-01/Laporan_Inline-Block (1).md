@@ -96,4 +96,4 @@ span.a {
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
 - W3Schools. (n.d.). CSS Inline-Block. Retrieved December 29,2026, from https://www.w3schools.com/css/css_inline-block.asp
-- Can I Use. (n.d.). CSS Inline-Block. Retrieved December 29,2026, from https://caniuse.com/inline-block
+- CanIUse. (n.d.). CSS Inline-Block. Retrieved December 29,2026, from https://caniuse.com/inline-block
