@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-24 12:00:00 +0700
 title: "CSS Z-Index"
 group: "CSS"
 sorts: 31
@@ -40,7 +40,7 @@ Catatan:
 
 ## Example
 
-### Contoh 1  Z-Index Positif
+### Contoh 1 Z-Index Positif
 Membuat kotak kedua tampil di depan kotak pertama.
 
 **Source Code**
@@ -84,7 +84,7 @@ Membuat kotak kedua tampil di depan kotak pertama.
 
 **Penjelasan:** Kedua kotak menggunakan `position: absolute`. Karena kotak 2 memiliki `z-index: 2`, sedangkan kotak 1 memiliki `z-index: 1`, kotak 2 tampil lebih depan.
 
-### Contoh 2  Z-Index Negatif
+### Contoh 2 Z-Index Negatif
 Menempatkan sebuah kotak di belakang kotak lain.
 
 **Source Code**
@@ -131,7 +131,7 @@ Menempatkan sebuah kotak di belakang kotak lain.
 
 **Penjelasan:** Kotak pink diberi `z-index: -1`, sedangkan teks diberi `z-index: 1`. Karena keduanya berada dalam wadah yang sama, teks tampil di depan kotak pink.
 
-### Contoh 3  Mengatur Urutan Tiga Kotak
+### Contoh 3 Mengatur Urutan Tiga Kotak
 Mengatur tiga kotak yang saling bertumpuk dengan nilai `z-index` berbeda.
 
 **Source Code**
@@ -293,11 +293,26 @@ Melihat urutan tampilan dua elemen yang bertumpuk ketika tidak diberi `z-index`.
 - Urutan HTML dapat memengaruhi tampilan ketika nilai `z-index` tidak ditentukan.
 - *Stacking context* dapat memengaruhi perbandingan nilai `z-index`.
 
-## Compability
+## Specification
+
+| Aspek | Keterangan |
+| --- | --- |
+| Teknologi | CSS (*Cascading Style Sheets*) |
+| Properti | `z-index` |
+| Fungsi | Mengatur urutan tumpukan elemen pada halaman web. |
+| Nilai yang digunakan | `auto`, bilangan bulat positif, nol, dan negatif. |
+| Nilai awal (*initial value*) | `auto` |
+| Elemen yang dapat menggunakan | Elemen dengan posisi selain `static`, serta item flex dan grid. |
+| Pewarisan (*inherited*) | Tidak diwariskan (*no*). |
+| Nilai hasil perhitungan (*computed value*) | Sesuai dengan nilai yang ditentukan (*as specified*). |
+| Jenis animasi (*animation type*) | Bilangan bulat (*integer*). |
+| Konteks penumpukan (*stacking context*) | Nilai `z-index` tertentu dapat membentuk konteks penumpukan baru. |
+
+## Compatibility
 
 Properti `z-index` didukung oleh browser modern seperti Google Chrome, Mozilla Firefox, Microsoft Edge, dan Safari. Hasilnya dapat dipengaruhi oleh *stacking context* dan jenis layout yang digunakan.
 
 ## Reference
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/css/css_z-index.asp
 
 
