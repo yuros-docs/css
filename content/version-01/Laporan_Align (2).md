@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: CSS Align
 group: CSS
 sorts: 35
@@ -54,7 +54,6 @@ Dengan CSS grid, Pengguna dapat memusatkan elemen, baik secara horizontal maupun
 Jika pengguna berurusan dengan elemen-elemen yang dimensinya tidak diketahui atau dinamis, teknik umum yang digunakan adalah position: absolute; lalu menggabungkannya dengan transform: translate(); ke pusat dari elemen.
 
 ## Attribute
-Contain attribute of documentation
 - margin: auto - Pusatkan elemen blok
 - text-align: center - Ratakan teks di dalam elemen
 - mengambang atau posisi - Penyelarasan kiri/kanan
@@ -62,32 +61,33 @@ Contain attribute of documentation
 - text-align: center;  - Untuk memusatkan teks di dalam elemen tingkat blok
 - float : Untuk menyelaraskan elemen ke kiri atau kanan
 
-## Example:
-###  code snipet 1 :
-Contoh Kode CSS Bagian Align :
+## Example
+###  Code Snipet 1 : Kode CSS Bagian Align 
+```
 .center {
   display: flex;
   justify-content: center;
   align-items: center;
 }
-
-###  code snipet 2
-Contoh Kode CSS Horizontal Align Bagian Center Align an Image :
+```
+###  Code Snipet 2 : Kode CSS Horizontal Align Bagian Center Align an Image 
+```
 img {
   display: block;
   margin-left: auto;
   margin-right: auto;
   width: 50%;
 }
+```
 
-###  code snipet 3
-Contoh Kode CSS Horizontal Align Bagian Center Align Text:
+###  Code Snipet 3 : Kode Dasar CSS Horizontal Align Bagian Center Align Text
+```
 p {
   text-align: center;
 }
-
-###  code snipet 4
-Contoh Kode CSS Vertical Align Bagian Center Align with Flexbox :
+```
+###  Code Snipet 4 : Kode CSS Vertical Align Bagian Center Align with Flexbox
+```
 center {
   display: flex;
   justify-content: center;
@@ -95,15 +95,17 @@ center {
   height: 100px;
   border: 4px solid green;
 }
-
-###  code snipet 5
-Contoh Kode CSS Vertical Align Bagian Center Align With Grid
+```
+###  code snipet 5 : Kode CSS Vertical Align Bagian Center Align With Grid
+```
 center {
   display: grid;
   place-items: center;
   height: 200px;
   border: 3px solid green;
 }
+```
+## Privacy and Security 
 
 ## Technical Summary
 - Align-items :	Mengatur perataan bawaan untuk semua item anak.
@@ -112,23 +114,17 @@ center {
 ## Spesifications
 - Modul Penyelarasan Kotak CSS Level 3
 - Modul Tata Letak Kotak Fleksibel CSS Level 1
+  
 ## Compability
 Contain of compability of subject to another technology, using table for this kind of informtion.
 Align Items : 
-- Chrome 29 
-- Edge - Dukungan penuh.Edge 12
-- Firefox. Dukungan penuh. Firefox 20
-- Opera – Dukungan penuh. Opera 16
-- Safari – Dukungan penuh.Safari 9
-- Chrome Android – Dukungan penuh. Chrome Android 29.
-- Firefox untuk Android – Dukungan penuh.Firefox untuk Android 20.
-- Opera Android – Dukungan penuh. Opera Android 16selengkapnya
-- Safari di iOS – Dukungan penuh.Safari di iOS 9.
-- Samsung Browser – Dukungan penuh. Browser Samsung 2
-- WebView Android – Dukungan penuh. WebView Android 4.4
-- WebView di iOS – Dukungan penuh.WebView di iOS 9
+| Versi | Dukungan | Keterangan|
+| ----------- | ----------- | ----------- |
+| Edge 20 | Didukung  | Align Items didukung Edge sejak versi tersebut |
+| Chrome 29 | Didukung | Align Items didukung Chrome sejak versi tersebut |
+
 
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
-- ref 1 : https://www.w3schools.com/css/css_align.asp
-- ref 2 : https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-items
+- W3schools. (n.d.). CSS_Align. Retrieved December 29,2026, from https://www.w3schools.com/css/css_align.asp
+- DeveloperMozilla. (n.d.). CSS_Align. Retrieved December 29,2026, from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-items
