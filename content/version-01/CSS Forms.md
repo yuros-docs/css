@@ -3,7 +3,7 @@ date: 2026-12-24 09:00:00 +0700
 title: CSS Forms
 group: CSS
 sort: 1
-terms: Progamming
+terms: Programming
 owner: Arleska Nur Aprily
 description: Cara menghias form HTML dengan CSS beserta contoh.
 ---
