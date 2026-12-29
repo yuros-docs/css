@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "CSS Masking PNG"
 group: "CSS Advanced"
 sorts: 6
-terms: "programming"
+terms: "markup language"
 owner: Laras Kinanthi Annanto
 description: "Menyembunyikan sebagian elemen dengan gambar PNG sebagai mask"
 ---
