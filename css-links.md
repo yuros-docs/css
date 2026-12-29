@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: CSS Links
-group: CSS
+date: 2026-12-28T20:38:00+07:00
+title: "CSS Links"
+group: "CSS"
 sorts: 22
-terms: stylesheet
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Styling HTML links with CSS
+description: "Styling HTML links with CSS"
 ---
 
 ## General
