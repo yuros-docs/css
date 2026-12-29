@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Image Centering"
 group: "CSS"
 sorts: 1
-terms: "programming"
+terms: "markup language"
 owner: Laras Kinanthi Annanto
 description: "Cara memusatkan gambar ditengah dengan CSS"
 ---
