@@ -2,7 +2,7 @@
 date: 2026-12-28T20:38:00+07:00
 title: "CSS Links"
 group: "CSS"
-sorts: 22
+sorts: 26 27 28
 terms: "programing"
 owner: Alisa Andini Berliana Fitri
 description: "Styling HTML links with CSS"
