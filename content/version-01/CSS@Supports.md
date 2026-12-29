@@ -1,26 +1,26 @@
 ---
-date: 2026-12-28
-title: Grid @supports
-group: CSS
-sorts: 2
-terms: programming
+date: 2026-12-28T09:00:00+07:00
+title: "Grid @supports"
+group: "CSS"
+sorts: 96
+terms: "programming"
 owner: Naura Tsabita
-description: menjelaskan bahasa pemrograman mengenai CSS bagian Grid @supports
+description: "menjelaskan bahasa pemrograman mengenai CSS bagian Grid @supports"
 ---
 
-# General
-## definisi
+## General
 CSS @supports ini merupakan aturan di dalam CSS yang berfungsi untuk memeriksa dukungan browser terhadap properti atau fitur CSS tertentu. Apabila fitur itu tersedia, kode CSS di dalam aturan @supports akan dijalankan. Sebaliknya, jika browser tidak mendukungnya, pengaturan tersebut tidak akan berlaku. Aturan ini dapat dipadukan dengan kondisi not, and, serta or untuk menentukan fitur yang hendak diuji.
 
-# Attribute
+## Attribute
 1. **@supports** digunakan untuk memeriksa apakah browser mendukung properti atau nilai CSS tertentu.
 2. **not** dapat dipakai ketika ingin menerapkan CSS saat browser tidak mendukung suatu fitur.
 3. **and** dipakai untuk mengecek beberapa syarat sekaligus, yang semuanya wajib terpenuhi.
 4. **or** digunakan apabila browser  mendukung setidaknya satu dari sejumlah syarat.
 5. **property** untuk menentukan properti dan nilai CSS yang ingin diperiksa dukungannya.
 
-# contoh
-## Memeriksa dukungan display flex
+## Example
+
+### code snipet 1
 ```
 <!DOCTYPE html>
 <html>
@@ -51,7 +51,7 @@ CSS @supports ini merupakan aturan di dalam CSS yang berfungsi untuk memeriksa d
 ```
 kodei ini digunakan untuk memeriksa apakah browser mendukung display: flex. Jika didukung, kedua bagian akan diatur menggunakan Flexbox. Jika tidak, browser tetap menggunakan pengaturan float sebagai alternatif.
 
-## Memeriksa dukungan CSS grid
+### code snipet 2
 ```
 <!DOCTYPE html>
 <html>
@@ -85,7 +85,7 @@ kodei ini digunakan untuk memeriksa apakah browser mendukung display: flex. Jika
 ```
 pada kode ini menggunakan display: table digunakan sebagai pengaturan awal. Jika browser mendukung CSS Grid, tampilan akan berubah menjadi dua kolom menggunakan display: grid.
 
-## Menggunakan kondisi not
+### code snipet 3
 ```
 <!DOCTYPE html>
 <html>
@@ -115,7 +115,7 @@ pada kode ini menggunakan display: table digunakan sebagai pengaturan awal. Jika
 ```
 pada kode tersebut menggunakan not untuk memeriksa apakah browser tidak mendukung display: grid. Jika tidak mendukung, bagian peringatan akan mendapatkan warna pink dan garis tepi merah.
 
-## Menggabungkan kondisi dengan and
+### code snipet 4
 ```
 <!DOCTYPE html>
 <html>
@@ -148,7 +148,7 @@ pada kode tersebut menggunakan not untuk memeriksa apakah browser tidak mendukun
 ```
 pada kode ini terdapat dua kondisi yang harus diperiksa, yaitu dukungan terhadap display: grid dan gap: 10px. Jika keduanya didukung browser, pengaturan Grid akan diterapkan. Jika salah satunya tidak didukung, pengaturan awal tetap digunakan.
 
-## Menggabungkan kondisi dengan or
+### code snipet 5
 ```
 <!DOCTYPE html>
 <html>
@@ -181,13 +181,20 @@ pada kode ini terdapat dua kondisi yang harus diperiksa, yaitu dukungan terhadap
 ```
 pada kode ini menggunakan or untuk memeriksa dukungan terhadap Flexbox atau Grid. Jika browser mendukung salah satunya, aturan di dalam @supports akan dijalankan. Jika keduanya tidak didukung, tampilan tetap menggunakan pengaturan awal.
 
-# keamanan dan privasi
+## Security and Privacy
+
 pada @supports hanya digunakan untuk memeriksa dukungan browser terhadap fitur CSS. Aturan ini tidak mengakses ataupun menyimpan data pribadi pengguna.
 
-# Ringkasan teknis
+## Technical Summary
+
 di dalam CSS @supports ini kondisi not, and, dan or dapat diterapkan untuk menentukan saat aturan CSS dijalankan. Apabila fitur tersebut tidak tersedia, pengaturan pengganti dapat dipakai supaya tampilan situs tetap berfungsi.
 
-# Kompatibilitas
+## Spesifications
+
+@supports digunakan untuk menyesuaikan aturan CSS dengan kemampuan browser. Jadi, jika browser mendukung properti atau nilai CSS tertentu, aturan tersebut akan diterapkan. Jika tidak, halaman tetap bisa menggunakan gaya alternatif yang sudah disediakan.
+
+## Compability
+
 didukung di
 
 - Goole Chrome
@@ -196,5 +203,6 @@ didukung di
 - Safari
 - opera
 
-# Refrensi
+## Reference
+
 - W3Schools. (n.d.). *CSS @supports rule*. https://www.w3schools.com/css/css_supports_rule.asp
