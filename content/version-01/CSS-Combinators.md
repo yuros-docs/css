@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Combinators"
 group: "CSS"
 sorts: 36
-terms: "programing"
+terms: "Styling"
 owner: Muhamad Zulfi Alfa Rhizzi
 description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas CSS Combinators"
 ---
