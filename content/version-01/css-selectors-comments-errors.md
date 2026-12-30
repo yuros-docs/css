@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T22:00:00+0700
+date: 2026-12-27T22:00:00+07:00
 title: "CSS Selectors, Comments, Errors"
 group: "CSS"
 sorts: 5
@@ -90,7 +90,7 @@ Topik dasar ini tidak memproses kredensial, sesi autentikasi, atau data pribadi 
 ## Technical Summary 
 Secara teknis, browser mengurai berkas CSS secara berurutan dan mencocokkan selector terhadap pohon DOM sebelum menghitung gaya akhir. Jika terjadi kesalahan pada sebuah deklarasi atau blok aturan, parser CSS cenderung mengabaikan bagian yang tidak valid tersebut dan melanjutkan pemrosesan aturan berikutnya, sementara komentar di dalam /* ... */ dilewati saat proses parsing.
 
-## Spesification
+## Specification
 Materi ini mengacu pada standar Cascading Style Sheets (CSS) yang bekerja berdampingan dengan dokumen HTML. Struktur aturan terdiri atas selector, blok deklarasi { property: value; }, pengelompokan selector berbasis koma (,), komentar blok /* ... */, serta mekanisme toleransi kesalahan (error recovery) pada parser browser.
 
 ## Compability
