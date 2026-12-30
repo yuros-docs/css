@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "CSS Relative Units"
 group: "CSS"
 sorts: 5
-terms: "programming"
+terms: "styling"
 owner: Salsabila Lutfiyah Azizah (1251170094-3C)
 description: "Transliterasi dan 5 contoh satuan relatif CSS (em, rem, %, vw, vh)"
 ---
@@ -57,4 +57,4 @@ Satuan relatif mendukung preferensi aksesibilitas pengguna (seperti pembesaran h
 | `vw` & `vh` | Didukung | Didukung | Didukung | Perhatikan bar UI pada mobile |
 
 ## Reference
-CSS Relative Units. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/css/css_units_relative.asp
+CSS Relative Units. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/css/css_units_relative.asp
