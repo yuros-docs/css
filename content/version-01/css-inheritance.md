@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "CSS Inheritance"
 group: "CSS"
-sorts: 161
-terms: "programing"
+sorts: 54
+terms: "Styling"
 owner: Mutia Irzaini Rahma
 description: "Penjelasan mengenai pewarisan nilai properti pada CSS"
 ---
