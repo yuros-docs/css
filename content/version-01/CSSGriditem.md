@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "CSS Grid item (Grid item named, grid item order)"
 group: "CSS"
 sorts: 93
-terms: "programming"
+terms: "styling"
 owner: Naura Tsabita
 description: "menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid tentang Grid kontainer yang didalam nya terdapat grid item named dan grid item order"
 ---
@@ -141,22 +141,26 @@ pada kode ini setiap bagian halaman diberi nama seperti header, menu, konten, da
 kode tersebut menggunakan properti order dipakai untuk mengubah urutan tampilnya setiap kotak. Angka yang diberikan menunjukkan urutan elemen, dimulai dari angka paling kecil.
 
 ## Security and Privacy
+
 pada item grid hanya digunakan untuk mengatur tampilan elemen pada halaman web, seperti posisi, ukuran, dan urutannya. Jadi, properti ini tidak digunakan untuk mengambil atau menyimpan data pribadi pengguna. Hal yang perlu diperhatikan ada pada penggunaan order, karena urutan elemen yang terlihat di layar bisa berbeda dengan urutan aslinya di HTML. Kalau susunannya tidak diperhatikan, pengguna yang menggunakan screen reader bisa kesulitan mengikuti informasi yang ditampilkan.
 
 ## Technical Summary
+
 Ada beberapa properti yang bisa digunakan, seperti `grid-column` untuk mengatur posisi elemen pada kolom dan `grid-row` untuk mengatur posisinya pada baris. Kemudian, `grid-area` digunakan untuk memberikan nama pada area elemen, sedangkan `grid-template-areas` mengatur susunan area tersebut. Jika ingin mengubah urutan tampilnya elemen, bisa menggunakan properti `order`.
 
 ## Spesifications
+
 Pada java CSS Grid Item tidak memiliki spesifikasi khusus.
 
 ## Compability
-dapat digunakan di
 
-- Google Chrome
-- Mozilla Firefox
-- Microsoft Edge
-- Safari
-- dan Opera
+| Browser | Compatibility |
+|---|---|
+| Google Chrome | Dapat menjalankan CSS Grid Item. |
+| Mozilla Firefox | Dapat menjalankan CSS Grid Item. |
+| Microsoft Edge | Dapat menjalankan CSS Grid Item. |
+| Safari | Dapat menjalankan CSS Grid Item. |
+| Opera | Dapat menjalankan CSS Grid Item. |
 
 ## Reference
 - W3Schools. (n.d.). *CSS grid items*. https://www.w3schools.com/css/css_grid_item.asp
