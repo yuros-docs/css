@@ -1,16 +1,11 @@
-**date: 2026-12-27**
-
-**title: "CSS Lists dan CSS Tables"**
-
-**group: "CSS"**
-
-**sorts: 5**
-
-**terms: "programing"**
-
-**owner: Puja Rahma Andini**
-
-**description: "Dokumentasi gabungan penataan daftar (CSS Lists) dan tabel (borders, ukuran, perataan, gaya, serta tabel responsif) di CSS beserta 5 contoh kode dari materi acuan."**
+---
+date: 2026-12-27T20:00:00+07:00
+title: "CSS Lists dan CSS Tables"
+group: "CSS"
+sorts: 22, 24
+terms: "markup language"
+owner: puja rahma andini
+description: "Dokumentasi gabungan penataan daftar (CSS Lists) dan tabel (borders, ukuran, perataan, gaya, serta tabel responsif) di CSS beserta 5 contoh kode dari materi acuan."
 ---
 
 ## General
@@ -36,37 +31,47 @@ tabel responsive CSS: Tabel responsif akan menampilkan bilah gulir horizontal ji
 
 ## Attribute
 Dokumentasi ini disusun pada tingkat dasar hingga menengah dengan fokus pada penataan komponen semantik HTML (`ul`, `ol`, dan `table`) melalui CSS. Cakupan materinya menggabungkan styling daftar, batas dan jarak tabel, perataan sel, efek visual, serta responsivitas melalui 5 contoh kode dari materi acuan.
+
 ## Example
 ### contoh 1: Hapus penanda item daftar
-ul {
+```ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
 }
+```
 ###  contoh 2 warna batas tabel
-table, th, td {
+```table, th, td {
   border: 1px solid green;
 }
+```
 ###  Contoh 3: lebar tabel dalam persen
-table {
+```table {
   width: 100%;
 }
+```
 ###  Contoh 4: membuat pembatas horizontal
-th, td {
+```th, td {
   border-bottom: 1px solid #ddd;
 }
+```
 ###  Contoh 5: Ratakan tengah elemen
-td {
+```td {
   text-align: center;
 }
+```
 ## Security and Privacy
 Properti styling daftar dan tabel pada contoh ini tidak memproses data secara langsung sehingga tidak memicu kebocoran data pada halaman statis. Namun pada aplikasi web nyata, nilai yang dirender ke dalam sel tabel atau daftar dinamis tetap perlu disanitasi untuk mencegah HTML/XSS injection, dan lapisan overlay transparan perlu dihindari agar tidak memicu clickjacking.
+
 ## Technical Summary
 Peramban menghitung marker box untuk list-style-* pada elemen daftar, sedangkan tata letak tabel mengevaluasi model border (collapse vs separate), padding sel, dan scroll container (overflow-x: auto) saat lebar konten melebihi lebar viewport.
+
 ## Spesifications
 Mengacu pada properti standar CSS (list-style-type, list-style-image, list-style-position, list-style, border, border-collapse, border-spacing, width, height, text-align, vertical-align, padding, border-bottom, :hover, :nth-child(), dan overflow-x) untuk elemen HTML ul, ol, li, table, tr, th, dan td. 
+
 ## Compability
 Seluruh properti pada dokumentasi ini kompatibel penuh di peramban modern (Chrome, Firefox, Safari, Edge) untuk desktop maupun perangkat bergerak. Perbedaan kecil biasanya hanya muncul pada visibilitas scrollbar bawaan sistem operasi (seperti macOS yang menyembunyikan scrollbar hingga digulir) atau tata letak print preview.
+
 ## Reference
 W3Schools. (n.d.). CSS Lists. W3Schools.
 
