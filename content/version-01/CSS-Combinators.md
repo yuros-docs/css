@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | CSS Combinators |
-| **group** | CSS |
-| **sorts** | 36 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** | Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas CSS Combinators |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "CSS Combinators"
+group: "CSS"
+sorts: 36
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas CSS Combinators"
+---
 
 ## General
 CSS combinator itu penghubung buat nentuin hubungan antar selector di CSS, jadi kita bisa milih elemen HTML yang lebih spesifik tanpa harus ngasih class satu per satu. Ada empat jenis utamanya: 
@@ -155,7 +155,13 @@ Tidak ada dampak langsung ke keamanan atau privasi data dari combinator CSS send
 ## Technical Summary
 Combinator menyaring elemen berdasarkan relasi pohon DOM (turunan, anak langsung, atau saudara kandung) sebelum properti CSS diterapkan.  
 
-## Compatibility
+## Spesifications
+- Ada empat combinator: spasi, >, +, dan ~.
+- Ditulis di antara dua selector.
+- Target gaya adalah elemen yang cocok dengan selector paling kanan.
+- + dan ~ cuma memilih saudara yang posisinya setelah elemen acuan.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Browser modern (Chrome, Firefox, Edge, Safari) | Tersedia | Spasi, >, +, dan ~ jalan normal |
@@ -163,4 +169,4 @@ Combinator menyaring elemen berdasarkan relasi pohon DOM (turunan, anak langsung
 | Tailwind CSS/utility CSS | Tersedia | Bisa dipakai di custom CSS atau variant turunan |
 
 ## Reference
-W3Schools. (n.d.). CSS combinators. W3Schools Online Web Tutorials. https://www.w3schools.com/css/css_combinators.asp
+- ref 1: W3Schools. (n.d.). CSS combinators. W3Schools Online Web Tutorials. https://www.w3schools.com/css/css_combinators.asp
