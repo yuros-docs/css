@@ -3,15 +3,13 @@ date: 2026-12-29
 title: CSS HEX and HEXA Colors
 group: CSS
 sorts: 7
-terms: CSS colors, HEX, HEXA, hexadecimal, opacity, transparency
+terms: styling
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai penggunaan kode warna hexadecimal dalam CSS, termasuk HEX 6 digit, HEX tiga digit, dan HEXA
 ---
 
 
-# General
-
-## 1. Pengertian CSS HEX and HEXA Colors
+## General
 HEX adalah salah satu format yang digunakan untuk nentuin warna dalam CSS. Penulisan warna HEX menggunakan tanda pagar (#) yang diikuti oleh enam karakter berupa angka dan huruf. Format HEX terdiri dari tiga bagian, yaitu merah (red), hijau (green), dan biru (blue). Setiap bagian diwakili oleh dua karakter hexadecimal dengan rentang nilai 00 sampai FF
 
 format penulisannya adalah `#RRGGBB`
@@ -35,7 +33,7 @@ Format penulisannya adalah `#RRGGBBAA`. 2 karakter terakhir digunakan untuk mene
 
 Nilai `00` berarti sepenuhnya transparan, sedangkan `FF` berarti tidak transparan sama sekali. Nilai `80` menunjukkan tingkat opacity sekitar 50%
 
-# Attribute
+## Attribute
 - HEX: format warna hexadecimal dalam CSS
 - HEXA: format HEX dengan tambahan alpha channel
 - #: tanda yang digunakan sebelum kode warna HEX
@@ -48,9 +46,10 @@ Nilai `00` berarti sepenuhnya transparan, sedangkan `FF` berarti tidak transpara
 - #RRGGBBAA: format HEX 8 digit
 - FF: nilai hexadecimal tertinggi
 - 00: nilai hexadecimal terendah
-# Example
+  
+## Example
 
-## Code Snippet 1 
+### Code Snipet 1 
 HEX Red
 ```css
 h1 {
@@ -58,7 +57,7 @@ h1 {
 }
 ```
 
-## Code Snippet 2 
+### Code Snipet 2 
 HEX Blue
 ```css
 h1 {
@@ -66,7 +65,7 @@ h1 {
 }
 ```
 
-## Code Snippet 3
+### Code Snipet 3
 HEX Gray
 ```css
 body {
@@ -74,7 +73,7 @@ body {
 }
 ```
 
-## Code Snippet 4
+### Code Snipet 4
 3 digit HEX
 ```css
 body {
@@ -90,7 +89,7 @@ p {
 }
 ```
 
-## Code Snippet 5
+### Code Snipet 5
 HEXA dengan transparasi
 ```css
 div {
@@ -98,25 +97,27 @@ div {
 }
 ```
 
-# Security and Privacy
+## Security and Privacy
 Penggunaan HEX dan HEXA tidak secara langsung berhubungan dengan perlindungan informasi pribadi. Tapi, warna yang dipilih tetap berpengaruh terhadap kenyamanan pengguna pas baca informasi di halaman web.
 
 Pemilihan warna sebaiknya memperhatikan kontras antara tulisan dan latar belakang. Transparansi juga perlu digunakan dengan tepat supaya teks dan informasi penting tetap terlihat dengan jelas.
 
+## Spesification
+tidak ditemukan
 
-# Technical Summary
+## Technical Summary
 HEX adalah format warna CSS yang menggunakan sistem hexadecimal dengan format enam digit. Setiap dua karakter mewakili komponen merah, hijau, dan biru.
 
 CSS juga mendukung bentuk singkat tiga digit kalo memenuhi ketentuan tertentu. HEXA menggunakan delapan digit dengan tambahan dua karakter untuk mengatur transparansi warna.
 
-# Compatibility
+## Compatibility
 HEX dan HEXA bisa digunakan pada berbagai properti CSS untuk mengatur warna elemen halaman web.
 
 Beberapa properti yang mendukung penggunaan warna ini adalah `color`, `background-color`, dan `border-color`.
 
 Format HEX juga bisa digunakan pada elemen HTML kaya heading, paragraf, div, tombol, dan elemen lainnya. HEXA bisa digunakan ketika warna membutuhkan pengaturan transparansi.
 
-# Reference
+## Reference
 W3Schools. (n.d.). *CSS HEX and HEXA Colors*. Retrieved December 28, 2026, from https://www.w3schools.com/css/css_colors_hex.asp
 
 
