@@ -3,7 +3,7 @@ date: 2026-12-28T19:20:00+07:00
 title: "CSS Functions"
 group: "CSS"
 sorts: 85
-terms: "programing"
+terms: "styling"
 owner: Fakhrul Rozi Armadani
 description: "Rangkuman lengkap CSS Functions dalam bahasa Indonesia berdasarkan referensi W3Schools, mencakup tabel fungsi matematika, warna, transformasi, dan referensi beserta 5 contoh kode."
 ---
