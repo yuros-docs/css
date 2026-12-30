@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Advance Dropdowns"
 group: CSS
 sorts: 42
-terms: "programing"
+terms: "styling"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Variasi dropdown lanjutan"
 ---
@@ -95,5 +95,4 @@ CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). CSS advanced dropdowns. https://www.w3schools.com/css/css_dropdowns_advanced.asp
