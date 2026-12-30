@@ -310,7 +310,16 @@ Melihat urutan tampilan dua elemen yang bertumpuk ketika tidak diberi `z-index`.
 
 ## Compability
 
-Properti `z-index` didukung oleh browser modern seperti Google Chrome, Mozilla Firefox, Microsoft Edge, dan Safari. Hasilnya dapat dipengaruhi oleh *stacking context* dan jenis layout yang digunakan.
+| Teknologi | Versi Minimum/Dukungan | Keterangan |
+| --- | --- | --- |
+| Google Chrome | 1.0 | Versi awal yang mendukung penuh |
+| Microsoft Edge/IE | 4.0 | Angka lama merujuk pada Internet Explorer |
+| Mozilla Firefox | 3.0 | Versi awal yang mendukung penuh |
+| Safari | 1.0 | Versi awal yang mendukung penuh |
+| Opera | 4.0 | Versi awal yang mendukung penuh |
+| HTML | Didukung | Diterapkan pada elemen HTML |
+| JavaScript | Didukung | Diubah melalui `element.style.zIndex` |
+| Flexbox dan Grid | Didukung | `z-index` berlaku pada item flex dan grid |
 
 ## Reference
 W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/css/css_z-index.asp
