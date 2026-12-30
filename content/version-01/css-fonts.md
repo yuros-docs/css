@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "CSS Fonts"
 group: "CSS"
 sorts: 17
-terms: "Programing"
+terms: "styling"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
 ---
@@ -22,14 +22,14 @@ Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```css
 .teks-sans {
   font-family: Arial, Helvetica, sans-serif;
 }
 ```
 
-### code snippet 2
+###  code snipet 2
 ```css
 .teks-miring-tebal {
   font-style: italic;
@@ -37,21 +37,21 @@ Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
 }
 ```
 
-### code snippet 3
+###  code snipet 3
 ```css
 .judul-besar {
   font-size: 32px;
 }
 ```
 
-### code snippet 4
+###  code snipet 4
 ```css
 .paragraf-standar {
   font-size: 1.125rem;
 }
 ```
 
-### code snippet 5
+###  code snipet 5
 ```css
 .font-ringkas {
   font: italic bold 18px Georgia, serif;
@@ -81,4 +81,4 @@ Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
 | `font` (Shorthand) | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh |
 
 ## Reference
-• Refsnes Data. (2026). CSS Fonts. W3Schools. w3schools.com<br>
+- Refsnes Data. (2026). CSS Fonts. W3Schools. w3schools.com
