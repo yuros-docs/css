@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "Grid @supports"
 group: "CSS"
 sorts: 96
-terms: "programming"
+terms: "styling"
 owner: Naura Tsabita
 description: "menjelaskan bahasa pemrograman mengenai CSS bagian Grid @supports"
 ---
@@ -195,13 +195,13 @@ di dalam CSS @supports ini kondisi not, and, dan or dapat diterapkan untuk menen
 
 ## Compability
 
-didukung di
-
-- Goole Chrome
-- Mozilla Firefox
-- Microsoft Edge
-- Safari
-- opera
+| Browser | Compatibility |
+|---|---|
+| Google Chrome | Didukung |
+| Mozilla Firefox | Didukung |
+| Microsoft Edge | Didukung |
+| Safari | Didukung |
+| Opera | Didukung |
 
 ## Reference
 
