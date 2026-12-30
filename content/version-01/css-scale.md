@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T08:55:00+07:00.
+date: 2026-12-29T09:35:00+07:00
 title: "CSS: Scale"
 group: "CCS 2D Transforms"
 sorts: 65
