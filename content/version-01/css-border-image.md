@@ -31,7 +31,7 @@ W3Schools menekankan bahwa elemen perlu memiliki pengaturan `border` agar border
 ### Nilai Slice
 Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohnya, `30`, `50`, `20%`, dan `30%` mengambil bagian gambar dengan ukuran pemotongan berbeda. File gambar yang dirujuk juga harus tersedia pada lokasi yang benar.
 
-## Attributes
+## Attribute
 | Properti CSS | Fungsi |
 | --- | --- |
 | `border-image` | Mengatur gambar bingkai dalam satu penulisan singkat. |
@@ -44,7 +44,7 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 | `padding` | Memberi jarak antara isi elemen dan border. |
 
 ## Example
-### Code Snippet 1: Border Image dengan Round
+### Code Snipet 1: Border Image dengan Round
 
 ```html
 <p class="bingkai1">Koleksi Buku</p>
@@ -59,7 +59,7 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 
 **Penjelasan:** `border: 10px solid transparent` menyediakan ruang bingkai. Gambar `border.png` dipotong dengan nilai `30`, lalu bagian tepinya diulang menggunakan `round`.
 
-### Code Snippet 2: Border Image dengan Stretch
+### Code Snipet 2: Border Image dengan Stretch
 
 ```html
 <p class="bingkai2">Layanan Perpustakaan</p>
@@ -74,7 +74,7 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 
 **Penjelasan:** Contoh ini menggunakan gambar dan nilai potongan yang sama seperti contoh pertama. Bedanya, `stretch` merentangkan bagian tepi gambar, bukan mengulangnya.
 
-### Code Snippet 3: Nilai Slice 50
+### Code Snipet 3: Nilai Slice 50
 
 ```html
 <p class="bingkai3">Informasi Buku</p>
@@ -89,7 +89,7 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 
 **Penjelasan:** Nilai `50` mengubah posisi pemotongan gambar dibandingkan nilai `30`. Karena bagian gambar yang dipakai berbeda, hasil bingkainya juga bisa berbeda.
 
-### Code Snippet 4: Slice Menggunakan Persentase
+### Code Snipet 4: Slice Menggunakan Persentase
 
 ```html
 <p class="bingkai4">Pengumuman</p>
@@ -104,7 +104,7 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 
 **Penjelasan:** `20%` menentukan pemotongan gambar menggunakan persentase dari ukuran gambar sumber. `round` mengulang bagian tepi yang dihasilkan.
 
-### Code Snippet 5: Properti Border Image Terpisah
+### Code Snipet 5: Properti Border Image Terpisah
 
 ```html
 <p class="bingkai5">Daftar Koleksi</p>
@@ -140,6 +140,6 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 | HTML | Menyediakan elemen yang diberi bingkai gambar. |
 | CSS | Mengatur gambar bingkai dengan `border-image` dan properti terkait. |
 
-## References
-W3Schools. (n.d.). CSS Border Images. Retrieved December 27, 2026, from https://www.w3schools.com/css/css3_border_images.asp
+## Reference
+W3Schools. (n.d.). *CSS Border Images*. Retrieved December 27, 2026 from https://www.w3schools.com/css/css3_border_images.asp
 
