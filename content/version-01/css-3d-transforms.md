@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: CSS 3D Transforms
 group: CSS
 sorts: 5
-terms: programing
+terms: styling
 owner: Selly Chandra Kirana
 description: Catatan dan 5 contoh kode CSS 3D Transforms (3D Transforms, Perspective, Card Flip, Cube, Carousel).
 ---
