@@ -2,8 +2,8 @@
 date: 2026-12-28T09:00:00+07:00
 title: "css object fit"
 group: "css"
-sorts: 1
-terms: "markup language"
+sorts: 75
+terms: "styling"
 owner: laras Kinanthi Annanto
 description: "mengatur cara gambar atau video menyesuaikan ukuran wadah"
 ---
@@ -157,10 +157,16 @@ img {
 -
 
 ## Compatibility
-`object-fit` didukung browser utama sejak januari 2020
+| Browser | Didukung mulai versi |
+| --- | ---|
+| Chrome | 32 |
+| Edge | 79 |
+| FireFox | 36 |
+| Safari | 10 |
+| Opera | 19 |
 
 ## Reference
 - ref 1: W3Schools. (n.d.). *CSS object-fit property*. https://www.w3schools.com/css/css3_object-fit.asp
-  
+- MDN Web Docs. (n.d.). object-fit. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit
 
 
