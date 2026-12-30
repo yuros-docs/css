@@ -140,7 +140,7 @@ HEX: Format penulisan warna menggunakan kode hexadecimal.
 
 Alpha: Nilai yang menentukan tingkat transparansi warna dalam format RGBA.
 
-## Example CSS Backgrounds
+## Example
 ### Code Snippet 1 - Mengatur Warna Background Halaman
 Contoh ini menggunakan background-color untuk memberikan warna latar belakang pada halaman website.
 ### Kode program:
@@ -326,8 +326,12 @@ Format RGBA menggunakan empat komponen, yaitu red, green, blue, dan alpha.
 
 Nilai alpha RGBA berada di antara 0.0 sampai 1.0.
 ## Compatibility
+|---|---|
+| background-color | Didukung oleh browser modern untuk mengatur warna latar belakang elemen HTML. |
+| opacity | Didukung oleh browser modern untuk mengatur transparansi elemen beserta isinya. |
+| RGBA | Didukung oleh browser modern untuk memberikan warna dengan tingkat transparansi tertentu. |
+| RGB dan HEX | Didukung oleh browser modern sebagai format penulisan warna CSS. |
 
-Properti CSS Backgrounds merupakan bagian dari CSS dan dapat digunakan pada browser modern yang mendukung CSS.
 ## Reference
 W3Schools. (n.d.). CSS Backgrounds. https://www.w3schools.com/css/css_background.asp
 
@@ -361,8 +365,8 @@ p {
   background-image: url("paper.gif");
 }
 
-## Example CSS background-image
-### 1: Background Image pada Seluruh Halaman
+## Example
+### Code Snippet 1 - Background Image pada Seluruh Halaman
 CSS
 
 body {
@@ -370,7 +374,7 @@ body {
 }
 
 ode tersebut digunakan untuk menambahkan gambar background.jpg sebagai latar belakang seluruh halaman website. Gambar akan ditampilkan pada bagian belakang konten halaman.
-### 2: Background Image pada Heading
+### Code Snippet 2 - Background Image pada Heading
 CSS
 
 h1 {
@@ -378,7 +382,7 @@ h1 {
 }
 
 Kode tersebut digunakan untuk memberikan gambar paper.gif sebagai latar belakang pada semua elemen heading. Gambar hanya akan muncul pada area elemen heading.
-### 3: Background Image pada Paragraf
+### Code Snippet 3 - Background Image pada Paragraf
 CSS
 
 p {
@@ -386,7 +390,7 @@ p {
 }
 
 Kode tersebut digunakan untuk menambahkan gambar pattern.png sebagai latar belakang pada elemen paragraf. Dengan begitu, setiap paragraf akan memiliki gambar sebagai background.
-### 4. Background Image pada Div
+### Code Snippet 4 - Background Image pada Div
 CSS
 
 div {
@@ -394,7 +398,7 @@ div {
 }
 
 Kode tersebut digunakan untuk menjadikan gambar nature.jpg sebagai latar belakang pada semua elemen. Gambar akan ditampilkan di belakang konten yang terdapat di dalam elemen tersebut.
-### 5. Background Image pada Class
+### Code Snippet 5 - Background Image pada Class
 CSS
 
 .container {
@@ -438,7 +442,11 @@ Penulisan gambar menggunakan fungsi url().
 Gambar background secara default dapat mengalami pengulangan.
 
 ## Compatibility
-Properti background-image merupakan bagian dari CSS dan didukung oleh browser modern.
+|---|---|
+| background-image | Didukung oleh browser modern untuk menambahkan gambar sebagai latar belakang elemen. |
+| url() | Digunakan untuk menentukan lokasi file gambar yang akan ditampilkan sebagai background. |
+| HTML Elements | Properti background-image dapat diterapkan pada berbagai elemen HTML, seperti body, h1, p, dan div. |
+| Class Selector | Dapat digunakan bersama background-image untuk memberikan gambar background pada elemen berdasarkan class. |
 
 ## Reference
 W3Schools. (n.d.). CSS Background Image. https://www.w3schools.com/css/css_background_image.asp
@@ -522,7 +530,8 @@ top: Menempatkan gambar di bagian atas.
 bottom: Menempatkan gambar di bagian bawah.
 
 center: Menempatkan gambar di bagian tengah.
-## Example CSS background-repeat dan background-position
+
+## Example
 ### Code Snippet 1 - Background Diulang ke Segala Arah
 CSS
 
@@ -591,7 +600,13 @@ no-repeat menampilkan gambar tanpa pengulangan.
 background-position mengatur posisi gambar background.
 
 ## Compatibility
-Properti background-repeat dan background-position merupakan bagian dari CSS dan didukung oleh browser modern.
+|---|---|
+| background-repeat | Didukung oleh browser modern untuk mengatur pengulangan gambar background. |
+| repeat | Didukung untuk mengulang gambar secara horizontal dan vertikal. |
+| repeat-x | Didukung untuk mengulang gambar secara horizontal. |
+| repeat-y | Didukung untuk mengulang gambar secara vertikal. |
+| no-repeat | Didukung untuk menampilkan gambar tanpa pengulangan. |
+| background-position | Didukung oleh browser modern untuk menentukan posisi gambar background. |
 
 ## Reference
 W3Schools. (n.d.). CSS Background Repeat. https://www.w3schools.com/css/css_background_repeat.asp
@@ -644,9 +659,8 @@ background-image: Digunakan untuk menambahkan gambar sebagai background.
 
 background-repeat: Digunakan untuk mengatur pengulangan gambar.
 
-background-position: Digunakan untuk menentukan posisi gambar background.
+background-position: Digunakan untuk menentukan posisi 
 
-## Example CSS background-attachment
 ### Code Snippet 1 - Background Tetap (Fixed)
 CSS
 
@@ -714,7 +728,10 @@ Nilai scroll digunakan untuk membuat background ikut bergerak.
 Nilai default: scroll.
 
 ## Compatibility
-Properti background-attachment merupakan bagian dari CSS dan didukung oleh browser modern. Efeknya dapat berbeda pada beberapa perangkat, terutama perangkat seluler.
+|---|---|
+| background-attachment | Didukung oleh browser modern untuk mengatur perilaku gambar background saat halaman digulir. |
+| fixed | Didukung untuk membuat background tetap pada posisinya. Efeknya dapat berbeda pada beberapa perangkat seluler. |
+| scroll | Didukung untuk membuat background mengikuti pergerakan halaman saat digulir. |
 
 ## Reference
 W3Schools. (n.d.). CSS Background Attachment. https://www.w3schools.com/css/css_background_attachment.asp
@@ -783,7 +800,7 @@ no-repeat: Menampilkan gambar tanpa pengulangan.
 
 fixed: Membuat background tetap pada posisinya.
 
-## Example CSS Background Shorthand
+## Example
 ### Code Snippet 1 -  Background dengan Warna
 CSS
 
@@ -844,7 +861,15 @@ Urutan nilai dapat disesuaikan dengan aturan sintaks CSS.
 
 Properti background-size dapat ditulis setelah posisi menggunakan pemisah garis miring (/), misalnya center / cover.
 ## Compatibility
-Properti background merupakan bagian dari CSS dan didukung oleh browser modern.
+|---|---|
+| background | Didukung oleh browser modern sebagai shorthand property untuk mengatur beberapa properti background sekaligus. |
+| background-color | Dapat digunakan untuk menentukan warna latar belakang. |
+| background-image | Dapat digunakan untuk menambahkan gambar latar belakang. |
+| background-position | Dapat digunakan untuk mengatur posisi gambar. |
+| background-size | Dapat digunakan untuk mengatur ukuran gambar background. |
+| background-repeat | Dapat digunakan untuk mengatur pengulangan gambar. |
+| background-attachment | Dapat digunakan untuk mengatur perilaku gambar ketika halaman digulir. |
+| background-origin dan background-clip | Dapat digunakan untuk mengatur area acuan dan area tampilan background. |
 
 ## Reference
 W3Schools. (n.d.). CSS Background Shorthand. https://www.w3schools.com/css/css_background_shorthand.asp
