@@ -1,17 +1,17 @@
 ---
-tanggal: 26 Desember 2026
-judul: CSS Optimization
-kelompok: ""
-jenis: 5
-ketentuan: pemograman
-pemilik: Raisha Robiatus Sholihah
-keterangan: Penjelasan CSS Optimization beserta contoh kode
+date: 2026-12-26T13:00:00+07:00
+title: "CSS Optimization"
+group: "CSS"
+sorts: 53
+terms: "Markup Language"
+owner: Raisha Robiatus Sholihah
+description: "Penjelasan CSS Optimization beserta contoh kode"
 ---
 
-#### General ####
+## General ##
 Optimasi performa CSS adalah upaya menulis, menyusun, dan mengelola kode CSS secara efisien agar website lebih cepat dimuat dan berjalan lancar. Dengan CSS yang ringan, waktu tunggu berkurang dan kenyamanan pengguna meningkat, terutama pada perangkat dengan spesifikasi rendah.
 
-#### Attribute ####
+## Attribute ##
 
 Praktik dan atribut utama dalam optimasi CSS meliputi:
 
@@ -23,9 +23,9 @@ Praktik dan atribut utama dalam optimasi CSS meliputi:
 * **Properti Animasi Ringan**: Mengutamakan `transform` dan `opacity` dibanding `width`, `height`, `left`, atau `top`.
 * **Gabungkan, Minify, dan Cache**: Menggabungkan file CSS, menghapus spasi/komentar (*minify*), serta memanfaatkan *browser caching*.
 
-#### Example ####
+## Example ##
 
-##### code snipet 1 #####
+### code snipet 1 ###
 ```
 Penggunaan selector sederhana:
 
@@ -38,7 +38,7 @@ body div ul li a.menu { color: blue; }
 Cukup memakai class `.menu` agar browser lebih cepat menemukan elemen.
 ```
 
-##### code snipet 2 #####
+### code snipet 2 ###
 ```
 Penggunaan *shorthand property*:
 
@@ -56,7 +56,7 @@ Penggunaan *shorthand property*:
 Empat baris deklarasi `padding` diringkas menjadi satu baris.
 ```
 
-##### code snipet 3 #####
+### code snipet 3 ###
 ```
 Penggunaan class sebagai pengganti *inline style*:
 
@@ -70,7 +70,7 @@ Penggunaan class sebagai pengganti *inline style*:
 Gaya ditulis satu kali dan dapat dipakai berulang kali.
 ```
 
-##### code snipet 4 #####
+### code snipet 4 ###
 ```
 Penggunaan `<link>` sebagai pengganti `@import`:
 
@@ -81,7 +81,7 @@ Penggunaan `<link>` sebagai pengganti `@import`:
 Browser dapat menemukan dan mengunduh file CSS lebih awal tanpa tertunda.
 ```
 
-##### code snipet 5 #####
+### code snipet 5 ###
 ```
 Animasi ringan menggunakan `transform`:
 
@@ -91,24 +91,24 @@ Animasi ringan menggunakan `transform`:
 Tombol membesar dengan halus tanpa memaksa browser menghitung ulang tata letak (*layout*).
 ```
 
-#### Security and Privacy ####
+## Security and Privacy ##
 
 * Menghindari *inline style* membantu penerapan *Content Security Policy* (CSP) yang ketat guna meminimalkan risiko serangan *Cross-Site Scripting* (XSS).
 * Saat memanfaatkan *cache* server untuk file CSS, pastikan tidak ada data sensitif atau spesifik pengguna yang disisipkan ke dalam file *stylesheet* publik tersebut.
 
-#### Technical Summary ####
+## Technical Summary ##
 
 * Browser membaca dan mencocokkan selector CSS dari kanan ke kiri, sehingga rantai selector yang panjang memperlambat proses pencocokan elemen di pohon DOM.
 * Mengubah properti geometri (`width`, `height`, `top`, `left`) memicu perhitungan ulang tata letak (*reflow*), sedangkan `transform` dan `opacity` dapat diproses pada tahap *composite* yang jauh lebih ringan.
 * Alat seperti CSS Minifier dan PostCSS dapat digunakan untuk menghapus spasi kosong dan komentar guna memperkecil ukuran file yang dikirim melalui jaringan.
 
-#### Spesifications ####
+## Spesifications ##
 
 * **CSS Selectors Level 3 & Level 4 (W3C)**: Mengatur standar efisiensi dan spesifisitas selector.
 * **CSS Transforms & Transitions (W3C)**: Mendefinisikan properti animasi yang ramah GPU (`transform`, `opacity`).
 * **HTML Living Standard (WHATWG)**: Mendefinisikan elemen `<link rel="stylesheet">` untuk pemuatan aset eksternal yang optimal.
 
-#### Compability ####
+## Compability ##
 
 | Teknik Optimasi | Dukungan Browser Modern | Dampak Utama |
 | ----- | ----- | ----- |
@@ -116,5 +116,5 @@ Tombol membesar dengan halus tanpa memaksa browser menghitung ulang tata letak (
 | Animasi `transform` & `opacity` | Didukung penuh | Mencegah *reflow* dan menjaga animasi tetap mulus |
 | Minification & Caching | Didukung penuh (PostCSS / Server) | Memperkecil *bandwidth* & mempercepat kunjungan ulang |
 
-#### Reference ####
+## Reference ##
 W3Schools. (t.t.). CSS performance optimization. Diakses 26 Desember 2026, dari https://www.w3schools.com/css/css_performance.asp
