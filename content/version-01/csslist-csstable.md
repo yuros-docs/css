@@ -2,7 +2,7 @@
 date: 2026-12-27T20:00:00+07:00
 title: "CSS Lists dan CSS Tables"
 group: "CSS"
-sorts: 22, 24
+sorts: 22
 terms: "markup language"
 owner: puja rahma andini
 description: "Dokumentasi gabungan penataan daftar (CSS Lists) dan tabel (borders, ukuran, perataan, gaya, serta tabel responsif) di CSS beserta 5 contoh kode dari materi acuan."
