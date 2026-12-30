@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 T09:00:00+07:00
+date: 2026-12-28t09:00:00+07:00
 title: "CSS Colors"
 group: "CSS"
 sorts: 59
-terms: "programming"
+terms: "markup language"
 owner: Mutiara Firsty Medinna
 description: "Penjelasan dan contoh Colors (advanced)"
 ---
