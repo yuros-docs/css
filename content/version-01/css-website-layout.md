@@ -10,6 +10,7 @@ description: "Fungsi dan cara mengatur tata letak website menggunakan CSS."
 
 ## General
 CSS Website Layout membahas cara mengatur susunan bagian-bagian dalam halaman website. Sebuah website biasanya memiliki **header**, **navigation bar**, **content**, dan **footer**. Dengan CSS, setiap bagian dapat diberi warna, jarak, posisi, dan susunan yang sesuai agar halaman mudah dibaca.
+
 #### Header
 Header adalah bagian atas halaman. Bagian ini biasanya menampilkan nama atau logo website. Pada contoh W3Schools, header diberi warna latar dengan `background-color`, teks diletakkan di tengah menggunakan `text-align: center`, dan ruang di dalamnya diatur menggunakan `padding`.
 #### Navigation Bar
@@ -21,7 +22,7 @@ Responsive layout berarti tampilan menyesuaikan ukuran layar. Media query dapat 
 #### Footer
 Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kontak atau hak cipta. Footer biasa mengikuti alur konten. Jika ingin footer selalu terlihat di bagian bawah layar, dapat digunakan `position: fixed`, `bottom: 0`, `left: 0`, dan `width: 100%`. Namun, footer tetap perlu dirancang agar tidak menutupi isi halaman.
 
-## Attributes
+## Attribute
 | Properti atau aturan | Fungsi |
 | --- | --- |
 | `background-color` | Mengatur warna latar. |
@@ -38,7 +39,7 @@ Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kont
 | `width` | Mengatur lebar elemen. |
 
 ## Example
-### Code Snippet 1: Header
+### Code Snipet 1: Header
 ```html
 <header>Perpustakaan Digital</header>
 <style>
@@ -51,7 +52,7 @@ Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kont
 ```
 **Penjelasan:** Kode ini membuat bagian atas website bertuliskan “Perpustakaan Digital”. `background-color` memberi warna abu-abu muda, `text-align: center` menempatkan tulisan di tengah, dan `padding: 10px` memberi jarak di dalam header.
 
-### Code Snippet 2: Menu Navigasi
+### Code Snipet 2: Menu Navigasi
 ```html
 <nav>
   <ul class="topnav">
@@ -81,7 +82,7 @@ Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kont
 ```
 **Penjelasan:** `display: flex` membuat menu Beranda dan Koleksi berjajar. `list-style-type: none` menghilangkan tanda daftar. Saat kursor diarahkan ke tautan, aturan `:hover` mengubah warna latar dan teks. Tautan `#beranda` dan `#koleksi` bekerja jika ada elemen dengan ID tersebut pada halaman.
 
-### Code Snippet 3: Konten Tiga Kolom yang Responsif
+### Code Snipet 3: Konten Tiga Kolom yang Responsif
 ```html
 <div class="flex-container">
   <div>Daftar Buku</div>
@@ -105,7 +106,7 @@ Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kont
 ```
 **Penjelasan:** Tiga bagian konten awalnya disusun mendatar dengan `flex-direction: row`. Jika lebar viewport 600px atau kurang, media query mengubahnya menjadi `column` sehingga konten tersusun ke bawah dan lebih mudah dibaca di layar kecil.
 
-### Code Snippet 4: Footer Biasa
+### Code Snipet 4: Footer Biasa
 ```html
 <footer>Kontak Perpustakaan</footer>
 <style>
@@ -118,7 +119,7 @@ Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kont
 ```
 **Penjelasan:** Footer menampilkan informasi kontak di bagian bawah alur halaman. Warna latarnya abu-abu muda, teksnya berada di tengah, dan `padding` memberi ruang di sekeliling tulisan.
 
-### Code Snippet 5: Footer Tetap
+### Code Snipet 5: Footer Tetap
 ```html
 <footer class="footer-tetap">Informasi Perpustakaan</footer>
 <style>
@@ -143,7 +144,7 @@ CSS Website Layout hanya mengatur tampilan. CSS tidak dapat digunakan untuk meli
 
 CSS Website Layout mengatur header, navigation bar, content, dan footer. Flexbox membantu menyusun konten, sedangkan media query memungkinkan susunannya berubah sesuai ukuran layar. Footer dapat dibuat biasa atau tetap di bagian bawah viewport.
 
-## SpeSifications
+## Spesifications
 - `display: flex` digunakan untuk menyusun elemen anak dalam flex container.
 - `flex-direction: row` menyusun elemen mendatar, sedangkan `column` menyusunnya vertikal.
 - `@media screen and (max-width: 600px)` berlaku ketika lebar viewport 600px atau kurang.
@@ -156,5 +157,5 @@ CSS Website Layout mengatur header, navigation bar, content, dan footer. Flexbox
 | HTML | Menyediakan struktur header, nav, div, dan footer. |
 | CSS | Mengatur tampilan dan susunan bagian halaman. |
 
-## References
+## Reference
 W3Schools. (n.d.). *CSS Website Layout*. Retrieved 27 Desember 2026, from https://www.w3schools.com/css/css_website_layout.asp
