@@ -3,7 +3,7 @@ date: 2026-12-28T19:20:00+07:00
 title: "CSS Variables"
 group: "CSS"
 sorts: 82
-terms: "programing"
+terms: "styling"
 owner: Fakhrul Rozi Armadani
 description: "Rangkuman lengkap CSS Variables dalam bahasa Indonesia berdasarkan referensi W3Schools, mencakup fungsi var(), Overriding, Variables dengan JavaScript, dan Variables dalam Media Queries."
 ---
