@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: CSS Align
 group: CSS
 sorts: 35
-terms: Programing
+terms: Styling
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi CSS bagian Align . Berisi fitur-fitur/properti yang dimiliki serta penjelasan dan juga contoh.
 ---
@@ -105,7 +105,7 @@ center {
   border: 3px solid green;
 }
 ```
-## Privacy and Security 
+## Security and Privacy 
 CSS Injection & Data Exfiltration: Jika aplikasi mengizinkan pengguna mengatur nilai perataan tata letak kustom (custom themes/widgets) tanpa validasi allowlist, injeksi CSS dapat dimanfaatkan untuk menyisipkan selektor atribut atau URL tracking guna mencuri data sensitif.
 
 ## Technical Summary
