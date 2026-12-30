@@ -70,7 +70,12 @@ Peramban menghitung marker box untuk list-style-* pada elemen daftar, sedangkan 
 Mengacu pada properti standar CSS (list-style-type, list-style-image, list-style-position, list-style, border, border-collapse, border-spacing, width, height, text-align, vertical-align, padding, border-bottom, :hover, :nth-child(), dan overflow-x) untuk elemen HTML ul, ol, li, table, tr, th, dan td. 
 
 ## Compability
-Seluruh properti pada dokumentasi ini kompatibel penuh di peramban modern (Chrome, Firefox, Safari, Edge) untuk desktop maupun perangkat bergerak. Perbedaan kecil biasanya hanya muncul pada visibilitas scrollbar bawaan sistem operasi (seperti macOS yang menyembunyikan scrollbar hingga digulir) atau tata letak print preview.
+
+| Lingkungan / Versi | Status Kompatibilitas | Catatan |
+| :--- | :--- | :--- |
+| Chrome / Edge | Didukung penuh | Properti *list* dan *table* standar bekerja normal |
+| Firefox | Didukung penuh | Konsisten untuk *layout* tabel dan daftar |
+| Safari (iOS / macOS) | Didukung penuh | Cek ulang *overflow* / *border-collapse* pada layar kecil |
 
 ## Reference
 W3Schools. (n.d.). CSS Lists. W3Schools.
