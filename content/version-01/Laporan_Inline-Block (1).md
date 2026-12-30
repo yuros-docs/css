@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: CSS Inline-Block
 group: CSS
 sorts: 34
-terms: Programing
+terms: Styling
 owner: Muhammad Taqy Asyam 
 description: Dokumentasi CSS bagian Align dan Inline-Block. Berisi fitur-fitur/properti yang dimiliki CSS Align dan InlineBlock serta penjelasan dan juga contoh.
 ---
@@ -11,9 +11,11 @@ description: Dokumentasi CSS bagian Align dan Inline-Block. Berisi fitur-fitur/p
 CSS Inline block adalah properti CSS yang menggabungkan dua fungsi yaitu inline dan block. Block adalah elemen yang selalu dimulai pada baris baru dan menempati seluruh lebar yang tersedia (membentang ke kiri dan kanan sejauh mungkin). Elemen inline adalah elemen yang tidak dimulai pada baris baru atau simplenya hanya menggunakan lebar yang diperlukan. Sedangkan inline block sendiri menampilkan elemen yang diformat seperti display inline, tetapi pengguna dapat menerapkan nilai tinggi (height), lebar (width), ruang dalam (padding), dan jarak luar (margin) seperti display block.
 
 ## Attribute
-
+-Height : Atribut yang mengatur tinggi.
+-Width : Atribut yang mengatur lebar.
+-Margin :  Atribut yang mengatur jarak luar.
+-Padding : Atribut yang mengatur ruang dalam.
 ## Example
-
 ### Code Snipet 1
 ```
 nav {
@@ -79,6 +81,7 @@ span.a {
 }
 ```
 ## Security and Privacy 
+Sanitasi Input: Menyaring (sanitize) dan membatasi properti yang diizinkan agar tidak ada injeksi kode berbahaya saat mengizinkan pengguna memasukkan kode CSS kustom.
 
 ## Technical Summary
 - Margin & Padding: margin-top, margin-bottom, padding-top, dan padding-bottom memengaruhi tinggi line box induknya (mendorong baris teks di atas atau di bawahnya).
@@ -94,6 +97,5 @@ span.a {
 | Firefox 3+ | Didukung  | Display:Inline-Block didukung Firefox sejak versi tersebut |
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
 - W3Schools. (n.d.). CSS Inline-Block. Retrieved December 29,2026, from https://www.w3schools.com/css/css_inline-block.asp
 - CanIUse. (n.d.). CSS Inline-Block. Retrieved December 29,2026, from https://caniuse.com/inline-block
