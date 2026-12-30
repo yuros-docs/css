@@ -1,27 +1,27 @@
 ---
-date: 2026-12-24 09:00:00+07:00
+date: 2026-12-27T09:00:00+07:00
 title: "CSS Website Layout"
 group: "CSS"
-sorts: 26 
+sorts: 56 
 terms: "website layout"
 owner: Susilawati
 description: "Fungsi dan cara mengatur tata letak website menggunakan CSS."
 ---
 
-# General
+## General
 CSS Website Layout membahas cara mengatur susunan bagian-bagian dalam halaman website. Sebuah website biasanya memiliki **header**, **navigation bar**, **content**, dan **footer**. Dengan CSS, setiap bagian dapat diberi warna, jarak, posisi, dan susunan yang sesuai agar halaman mudah dibaca.
-### Header
+#### Header
 Header adalah bagian atas halaman. Bagian ini biasanya menampilkan nama atau logo website. Pada contoh W3Schools, header diberi warna latar dengan `background-color`, teks diletakkan di tengah menggunakan `text-align: center`, dan ruang di dalamnya diatur menggunakan `padding`.
-### Navigation Bar
+#### Navigation Bar
 Navigation bar berisi tautan untuk berpindah ke halaman atau bagian lain. Menu dapat disusun mendatar menggunakan `display: flex`. Properti `list-style-type: none` menghilangkan tanda daftar, sedangkan `text-decoration: none` menghilangkan garis bawah tautan. Tampilan tautan juga bisa berubah saat kursor diarahkan ke atasnya dengan `:hover`.
-### Content dan Kolom
+#### Content dan Kolom
 Bagian content menampilkan isi utama website. W3Schools menjelaskan contoh layout satu kolom, dua kolom, dan tiga kolom. Layout satu kolom sering digunakan pada layar kecil, sedangkan dua atau tiga kolom dapat digunakan saat ruang layar lebih luas. Dengan Flexbox, `flex-direction: row` menyusun konten mendatar dan `flex-direction: column` menyusunnya ke bawah.
-### Responsive Layout
+#### Responsive Layout
 Responsive layout berarti tampilan menyesuaikan ukuran layar. Media query dapat digunakan untuk mengubah aturan CSS pada lebar layar tertentu. Misalnya, `@media screen and (max-width: 600px)` dapat mengubah susunan tiga kolom menjadi satu kolom saat lebar viewport 600px atau kurang.
-### Footer
+#### Footer
 Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kontak atau hak cipta. Footer biasa mengikuti alur konten. Jika ingin footer selalu terlihat di bagian bawah layar, dapat digunakan `position: fixed`, `bottom: 0`, `left: 0`, dan `width: 100%`. Namun, footer tetap perlu dirancang agar tidak menutupi isi halaman.
 
-## 2. Attributes
+## Attributes
 | Properti atau aturan | Fungsi |
 | --- | --- |
 | `background-color` | Mengatur warna latar. |
@@ -37,7 +37,7 @@ Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kont
 | `bottom` | Mengatur jarak elemen yang diposisikan dari sisi bawah. |
 | `width` | Mengatur lebar elemen. |
 
-# Example
+## Example
 ### Code Snippet 1: Header
 ```html
 <header>Perpustakaan Digital</header>
@@ -136,25 +136,25 @@ Footer berada di bagian bawah halaman dan biasanya berisi informasi seperti kont
 ```
 **Penjelasan:** `position: fixed` membuat footer tetap terlihat meskipun halaman digulir. `bottom: 0` menempatkannya di bawah viewport, sedangkan `width: 100%` membuatnya memenuhi lebar layar. Pada halaman nyata, sediakan ruang bawah agar footer tidak menutupi konten.
 
-# Security and Privacy
+## Security and Privacy
 CSS Website Layout hanya mengatur tampilan. CSS tidak dapat digunakan untuk melindungi data pribadi. Keamanan data perlu diatur melalui aplikasi atau server.
 
-# Technical Summary
+## Technical Summary
 
 CSS Website Layout mengatur header, navigation bar, content, dan footer. Flexbox membantu menyusun konten, sedangkan media query memungkinkan susunannya berubah sesuai ukuran layar. Footer dapat dibuat biasa atau tetap di bagian bawah viewport.
 
-# Specifications
+## SpeSifications
 - `display: flex` digunakan untuk menyusun elemen anak dalam flex container.
 - `flex-direction: row` menyusun elemen mendatar, sedangkan `column` menyusunnya vertikal.
 - `@media screen and (max-width: 600px)` berlaku ketika lebar viewport 600px atau kurang.
 - `position: fixed` menempatkan elemen secara tetap terhadap viewport pada penggunaan umum.
 - `z-index` membantu mengatur urutan tumpukan elemen yang sesuai.
 
-# Compatibility
+## Compability
 | Teknologi | Keterangan |
 | --- | --- |
 | HTML | Menyediakan struktur header, nav, div, dan footer. |
 | CSS | Mengatur tampilan dan susunan bagian halaman. |
 
-# References
-W3Schools. (n.d.). *CSS Website Layout*. https://www.w3schools.com/css/css_website_layout.asp
+## References
+W3Schools. (n.d.). *CSS Website Layout*. Retrieved 27 Desember 2026, from https://www.w3schools.com/css/css_website_layout.asp
