@@ -1,10 +1,10 @@
 ---
-date: 2026-12-27
+date: 2026-12-29T07:45:00+07:00.
 title: "CSS: Skew dan Matrix"
 group: "CSS 2D Transforms"
 sorts: 65
 terms: "styling"
-owner: "Shalwa Hilma"
+owner: "shalwa hilma"
 description: "Fungsi skewX(), skewY(), skew(), dan matrix() untuk memiringkan serta menggabungkan transformasi 2D."
 ---
 ## General
