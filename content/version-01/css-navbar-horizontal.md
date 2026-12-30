@@ -2,8 +2,8 @@
 date: 2026-12-24T09:00:00+07:00
 title: "CSS Navigation Bar Horizontal"
 group: CSS
-sorts: 41.3
-terms: "programing"
+sorts: 42
+terms: "styling"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Navigation bar yang tersusun menyamping"
 ---
@@ -84,5 +84,4 @@ CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1:W3Schools. (n.d.). CSS horizontal navbar. https://www.w3schools.com/css/css_navbar_horizontal.asp
