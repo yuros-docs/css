@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: CSS HEX and HEXA Colors
 group: CSS
 sorts: 7
@@ -14,7 +14,7 @@ HEX adalah salah satu format yang digunakan untuk nentuin warna dalam CSS. Penul
 
 format penulisannya adalah `#RRGGBB`
 
-## 2. HEX Value
+**HEX Value**
 HEX pake sistem bilangan hexadecimal yang punya angka 0 sampai dan huruf A sampai F
 Contoh:
 
@@ -23,10 +23,10 @@ body {
   background-color: #ff0000;
 }
 ```
-## 3. Digit Hex Value
+**Digit Hex Value**
 CSS juga mendukung penulisan HEX dalam bentuk 3 digit. Formatnya: "#RGB'. Bentuk 3 digit ini versi singkat dari kode 6 digit kalo ada pasangan karakter yang punya nilai yang sama
 
-## 4. HEXA Value
+**HEXA Value**
 HEXA merupakan pengembangan dari HEX yang memiliki tambahan alpha channel untuk mengatur transparansi warna.
 
 Format penulisannya adalah `#RRGGBBAA`. 2 karakter terakhir digunakan untuk menentukan tingkat transparansi
@@ -102,7 +102,7 @@ Penggunaan HEX dan HEXA tidak secara langsung berhubungan dengan perlindungan in
 
 Pemilihan warna sebaiknya memperhatikan kontras antara tulisan dan latar belakang. Transparansi juga perlu digunakan dengan tepat supaya teks dan informasi penting tetap terlihat dengan jelas.
 
-## Spesification
+## Spesifications
 tidak ditemukan
 
 ## Technical Summary
