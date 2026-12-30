@@ -81,6 +81,6 @@ CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 | `position: fixed`: | didukung browser modern, tampilannya di ponsel |
 | `:hover` | : di layar sentuh perilakunya tidak sama dengan mouse |
 
-### Reference
+## Reference
 
 - ref 1: W3Schools. (n.d.). CSS vertical navbar. https://www.w3schools.com/css/css_navbar_vertical.asp
