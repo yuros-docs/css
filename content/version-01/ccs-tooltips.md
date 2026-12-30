@@ -228,6 +228,38 @@ Berikut adalah lima contoh implementasi CSS Tooltips dan Tooltip Arrows yang dig
 }
 ```
 
+## Security and Privacy
+
+Secara bawaan, implementasi *tooltip* berbasis CSS murni tidak melibatkan eksekusi skrip di sisi klien maupun pengiriman data pengguna ke server, sehingga memiliki risiko keamanan dan privasi yang sangat rendah. Namun, beberapa hal berikut tetap perlu diperhatikan:
+
+- **Hindari Konten Sensitif di Dalam Tooltip:** Teks yang disimpan di dalam elemen `.tooltiptext` tetap berada di dalam DOM (*Document Object Model*) meskipun disembunyikan menggunakan `visibility: hidden;` atau `opacity: 0;`. Jangan pernah menaruh informasi rahasia seperti token, kata sandi, atau data pribadi sensitif di dalam tooltip.
+- **Pencegahan UI Redressing (Clickjacking/Overlay Abuse):** Penggunaan `position: absolute;` dan `z-index` yang terlalu tinggi secara tidak terkendali dapat menutupi elemen interaktif penting lain di halaman. Pastikan posisi dan ukuran tooltip tidak menghalangi tombol utama atau tautan keamanan.
+- **Sanitasi Input Dinamis:** Jika teks tooltip diisi secara dinamis dari *database* atau input pengguna (melalui *backend* maupun JavaScript), pastikan teks tersebut telah melalui proses *escaping*/sanitasi HTML untuk mencegah celah *Cross-Site Scripting* (XSS).
+
+## Technical Summary
+
+Secara teknis, mekanisme kerja CSS Tooltips dan Tooltip Arrows memanfaatkan alur *rendering* dan *stacking context* pada CSS:
+
+- **Mekanisme Penempatan (*Positioning Context*):** Elemen induk (`.tooltip`) diberikan `position: relative;` untuk menciptakan batas koordinat baru. Elemen anak (`.tooltiptext`) diberikan `position: absolute;` agar keluar dari alur dokumen normal (*normal document flow*), sehingga saat muncul tidak menggeser elemen di sekitarnya.
+- **Mekanisme Pemicu & Transisi:** Perubahan status visual dipicu oleh *pseudo-class* `:hover`. Penggunaan kombinasi `visibility: hidden` dengan `opacity: 0` memungkinkan properti `transition` bekerja untuk efek *fade-in*, berbeda dengan `display: none` yang tidak mendukung transisi animasi langsung.
+- **Geometri Panah (*CSS Border Triangle Hack*):** *Pseudo-element* `::after` memiliki dimensi konten `0x0` (`content: ""`). Ketika keempat sisi diberi `border-width: 6px;` dan `border-style: solid;`, peramban memotong setiap sisi *border* secara diagonal di sudutnya. Dengan membuat tiga sisi berwarna `transparent` dan satu sisi berwarna solid (`#111`), hanya satu segitiga yang terlihat sebagai panah penunjuk.
+- **Aksesibilitas (*Accessibility*):** Untuk pengguna *keyboard* dan pembaca layar (*screen reader*), sebaiknya tambahkan dukungan *pseudo-class* `:focus` atau `:focus-within` serta atribut ARIA (`role="tooltip"`, `aria-describedby`) agar tooltip tetap dapat diakses tanpa kursor tetikus.
+
+## Spesifications
+
+Berikut adalah spesifikasi teknis dan standar yang mendasari penggunaan CSS Tooltips dan Tooltip Arrows:
+
+- **Teknologi Inti:** HTML5 dan CSS (CSS2.1 / CSS3).
+- **Modul CSS Terkait:**
+  - *CSS Positioned Layout Module Level 3* (`position`, `top`, `right`, `bottom`, `left`, `z-index`).
+  - *CSS Pseudo-Elements Module Level 4* (`::after`).
+  - *Selectors Level 3/4* (`:hover`).
+  - *CSS Transitions Level 1* (`transition`, `opacity`).
+  - *CSS Backgrounds and Borders Module Level 3* (`border-width`, `border-style`, `border-color`, `border-radius`).
+  - *CSS Transforms Module Level 1* (`transform: translateY()`).
+- **Ketergantungan Skrip:** Tidak memerlukan JavaScript (*zero-JS*).
+- **Satuan & Penataan Letak:** Menggunakan kombinasi persentase (`%`), piksel (`px`), dan margin negatif atau `translateY(-50%)` untuk pemusatan (*centering*) horizontal dan vertikal.
+
 ## Compability
 
 CSS Tooltips dan Tooltip Arrows menggunakan properti CSS2/CSS3 standar yang didukung secara luas oleh seluruh peramban web modern.
@@ -245,3 +277,5 @@ CSS Tooltips dan Tooltip Arrows menggunakan properti CSS2/CSS3 standar yang didu
 ## Reference
 
 - W3Schools. (n.d.). *CSS Tooltip*. W3Schools Online Web Tutorials. https://www.w3schools.com/css/css_tooltip.asp
+- MDN Web Docs. (n.d.). *::after - CSS: Cascading Style Sheets*. Mozilla. https://developer.mozilla.org/en-US/docs/Web/CSS/::after
+- MDN Web Docs. (n.d.). *position - CSS: Cascading Style Sheets*. Mozilla. https://developer.mozilla.org/en-US/docs/Web/CSS/position
