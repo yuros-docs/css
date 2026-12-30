@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-27T22:00:00+0700
-Title: "CSS Selectors, Comments, Errors"
-Group: "CSS"
-Sorts: 5
-Terms: "Markup Language" 
-Owner: Aulia Hersyafira Harahap 
-Description: "Penjelasan singkat mengenai CSS Selectors (Selectors, Grouping Selectors), CSS Comments, CSS Errors" 
+date: 2026-12-27T22:00:00+0700
+title: "CSS Selectors, Comments, Errors"
+group: "CSS"
+sorts: 5
+terms: "Markup Language" 
+owner: Aulia Hersyafira Harahap 
+description: "Penjelasan singkat mengenai CSS Selectors (Selectors, Grouping Selectors), CSS Comments, CSS Errors" 
 ---
 
 ## General
@@ -14,7 +14,8 @@ CSS adalah bahasa stylesheet yang digunakan untuk mengatur tampilan dan tata let
 ## Attribute
 Cakupan materi pada CSS ini meliputi Selectors, Grouping Selectors, Comments, dan Errors. Format keluaran utamanya adalah rendering visual elemen HTML pada browser. Penulisan aturan CSS menggunakan pasangan properti dan nilai di dalam kurung kurawal {} dengan pemisah titik koma (;), serta umumnya bersifat case-insensitive pada nama properti standar meskipun nama class atau ID dapat sensitif terhadap penulisan.
 
-## Example:
+## Example
+
 1. Contoh Element, ID, dan class selector
 ```
 p {
@@ -89,7 +90,7 @@ Topik dasar ini tidak memproses kredensial, sesi autentikasi, atau data pribadi 
 ## Technical Summary 
 Secara teknis, browser mengurai berkas CSS secara berurutan dan mencocokkan selector terhadap pohon DOM sebelum menghitung gaya akhir. Jika terjadi kesalahan pada sebuah deklarasi atau blok aturan, parser CSS cenderung mengabaikan bagian yang tidak valid tersebut dan melanjutkan pemrosesan aturan berikutnya, sementara komentar di dalam /* ... */ dilewati saat proses parsing.
 
-## Specification
+## Spesification
 Materi ini mengacu pada standar Cascading Style Sheets (CSS) yang bekerja berdampingan dengan dokumen HTML. Struktur aturan terdiri atas selector, blok deklarasi { property: value; }, pengelompokan selector berbasis koma (,), komentar blok /* ... */, serta mekanisme toleransi kesalahan (error recovery) pada parser browser.
 
 ## Compability
