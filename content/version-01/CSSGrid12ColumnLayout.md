@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "Grid 12-column layout"
 group: CSS
 sorts: 94
-terms: "programming"
+terms: "styling"
 owner: Naura Tsabita
 description: "menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid 12-column layout"
 ---
@@ -282,12 +282,13 @@ CSS 12-Column Grid menggunakan 12 kolom untuk mengatur tata letak halaman. Setia
 
 ## Compability
 
-di dukung di 
-- Google Chrome
-- Mozilla Firefox
-- Microsoft Edge
-- Safari
-- opera
+| Browser | Compatibility |
+|---|---|
+| Google Chrome | Didukung |
+| Mozilla Firefox | Didukung |
+| Microsoft Edge | Didukung |
+| Safari | Didukung |
+| Opera | Didukung |
 
 ## Reference
 
