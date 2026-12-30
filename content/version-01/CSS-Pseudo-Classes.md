@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00|
-| **title** | CSS Pseudo-Classes |
-| **group** | CSS |
-| **sorts** | 1 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** |  Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas CSS Pseudo-Classes |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "CSS Pseudo-Classes"
+group: "CSS"
+sorts: 37
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas CSS Pseudo-Classes"
+---
 
 ## General
 Pseudo-class itu kata kunci yang ditempel ke selector pakai titik dua (:) buat ngasih gaya pas elemen lagi ada di kondisi tertentu, misalnya pas kena hover atau lagi fokus. Di tautan (<a>), urutannya juga ngaruh (:link, :visited`, :hover, :active) biar aturan di bawahnya tidak ketiban. Selain interaksi, ada juga yang ngelihat posisi elemen di induknya kayak :first-child.
@@ -125,7 +125,13 @@ Tidak ada dampak langsung ke keamanan atau privasi dari pseudo-class itu sendiri
 ## Technical Summary
 Pseudo-class mencocokkan kondisi atau posisi state elemen di pohon dokumen saat browser mengevaluasi selector
 
-## Compatibility
+## Spesifications
+- Ditulis dengan satu titik dua, contohnya selector:pseudo-class.
+- Kelompok interaksi: :hover, :focus, dan :active.
+- Kelompok struktur: :first-child, :last-child, dan :nth-child().
+- Bisa digabung dengan selector elemen, class, maupun id.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Browser modern (Chrome, Firefox, Edge, Safari) | Tersedia | Interaksi dan structural pseudo-class jalan normal |
@@ -133,4 +139,4 @@ Pseudo-class mencocokkan kondisi atau posisi state elemen di pohon dokumen saat 
 | Tailwind CSS/utility CSS | Tersedia | Punya variant seperti hover:, focus:, dan first: |
 
 ## Reference
-W3Schools. (n.d.). CSS pseudo-classes. W3Schools Online Web Tutorials. https://www.w3schools.com/css/css_pseudo_classes.asp
+- ref 1: W3Schools. (n.d.). CSS pseudo-classes. W3Schools Online Web Tutorials. https://www.w3schools.com/css/css_pseudo_classes.asp
