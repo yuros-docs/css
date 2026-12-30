@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T09.00+07.00
+date: 2026-12-29T09:00:00+07:00
 title: CSS RGB and RGBA Colors
 group: CSS
 sorts: 7
@@ -83,7 +83,7 @@ div {
 ## Security and Privacy
 penggunaan warna RGB dan RGBA umumnya ga berkaitan langsung dengan keamanan data pribadi. Tapi, pemilihan warna pada halaman web tetap perlu diperhatikan biar informasi gampang dibaca dan ga membingungkan pengguna
 
-## Spesification
+## Spesifications
 tidak ditemukan
 
 ## Technical Summary
