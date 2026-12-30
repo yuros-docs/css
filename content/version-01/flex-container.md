@@ -3,9 +3,9 @@ date: 2026-12-24T09:00:00+07:00
 title: "flex container"
 group: "css"
 sorts: 37
-terms: "programing"
+terms: "styling"
 owner: Aston Kelana Untara
-description: "content description"
+description: "dokumentasi flex container"
 ---
 
 ## General
@@ -170,50 +170,40 @@ Aksesibilitas   : Urutan sumber HTML tetap penting karena order hanya mengubah t
 Keamanan        : CSP style-src dapat membatasi sumber stylesheet; validasi diperlukan untuk CSS dari input pengguna.
 ```
 ## Compability
-```
-Kompatibilitas browser:
-- Flexbox didukung browser modern seperti Google Chrome, Microsoft Edge, Mozilla Firefox, Safari, Opera, iOS Safari, dan browser Android modern.
-- Data Can I Use yang diakses pada 29 Desember 2026 menunjukkan dukungan global sekitar 97.54% untuk CSS Flexible Box Layout Module. Angka dapat berubah mengikuti versi browser dan statistik penggunaan.
-- Chrome, Edge, Firefox, dan Safari versi modern mendukung sintaks Flexbox tanpa prefix vendor.
-- Browser lama dapat memakai implementasi Flexbox versi awal yang memerlukan prefix vendor dan memiliki perilaku berbeda.
-- Internet Explorer 10 memakai sintaks Flexbox lama dengan prefix -ms- dan tidak sepenuhnya sama dengan sintaks modern. Internet Explorer 11 memiliki dukungan Flexbox, tetapi bug implementasi lama perlu diuji jika masih menjadi target.
-- Untuk browser lama, periksa tabel kompatibilitas tiap properti dan uji layout pada browser target.
+| Aspek | Detail |
+| --- | --- |
+| Dukungan browser modern | Didukung oleh Google Chrome, Microsoft Edge, Mozilla Firefox, Safari, Opera, iOS Safari, dan browser Android modern |
+| Dukungan global (Can I Use) | Sekitar 97.54% untuk CSS Flexible Box Layout Module (diakses 29 Desember 2026); angka dapat berubah mengikuti versi browser dan statistik penggunaan |
+| Sintaks & prefix modern | Chrome, Edge, Firefox, dan Safari versi modern mendukung Flexbox tanpa prefix vendor |
+| Browser lama (umum) | Dapat memakai implementasi awal yang memerlukan prefix vendor dan memiliki perilaku berbeda |
+| Internet Explorer (IE 10 & IE 11) | IE 10 memakai sintaks lama dengan prefix `-ms-` (tidak sepenuhnya sama dengan sintaks modern); IE 11 mendukung Flexbox namun bug implementasi lama perlu diuji jika masih menjadi target |
+| Rekomendasi pengujian | Untuk browser lama, periksa tabel kompatibilitas tiap properti dan uji layout pada browser target |
 
-Kompatibilitas properti:
-- display: flex dan display: inline-flex merupakan dasar Flexbox modern.
-- flex-direction, flex-wrap, flex-flow, justify-content, align-items, dan align-content didukung browser modern.
-- order, flex-grow, flex-shrink, flex-basis, flex, dan align-self didukung browser modern.
-- @media dan max-width merupakan fitur CSS Media Queries yang didukung browser modern.
-- Perilaku detail dapat berbeda pada browser lawas, terutama perhitungan ukuran minimum item, overflow, dan kombinasi flex-basis dengan ukuran konten.
-- Prefix vendor biasanya tidak diperlukan untuk browser modern. Hindari prefix lama tanpa kebutuhan kompatibilitas yang jelas.
-```
+| Properti / Fitur | Status Kompatibilitas | Catatan |
+| --- | --- | --- |
+| `display: flex`, `display: inline-flex` | Didukung browser modern | Dasar Flexbox modern |
+| `flex-direction`, `flex-wrap`, `flex-flow`, `justify-content`, `align-items`, `align-content` | Didukung browser modern | Properti container Flexbox |
+| `order`, `flex-grow`, `flex-shrink`, `flex-basis`, `flex`, `align-self` | Didukung browser modern | Properti item Flexbox |
+| `@media`, `max-width` | Didukung browser modern | Fitur CSS Media Queries |
+| Perilaku detail di browser lawas | Berpotensi berbeda | Perhatikan perhitungan ukuran minimum item, overflow, dan kombinasi `flex-basis` dengan ukuran konten |
+| Prefix vendor | Umumnya tidak diperlukan | Hindari prefix lama tanpa kebutuhan kompatibilitas yang jelas |
+
 ## Reference
 
-1. CSS Flexbox / Flexbox Intro
-   https://www.w3schools.com/css/css3_flexbox.asp
+Can I Use. (n.d.). *CSS Flexible Box Layout Module*. https://caniuse.com/flexbox
 
-2. CSS Flex Container
-   https://www.w3schools.com/css/css3_flexbox_container.asp
+MDN Web Docs. (n.d.). *Content-Security-Policy: style-src*. https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/style-src
 
-3. CSS Flex Items
-   https://www.w3schools.com/css/css3_flexbox_items.asp
+MDN Web Docs. (2026). *CSS flexible box layout*. https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout
 
-4. CSS Responsive Flexbox
-   https://www.w3schools.com/css/css3_flexbox_responsive.asp
+OWASP Foundation. (n.d.). *Testing for CSS injection (WSTG-CLNT-05)*. OWASP Web Security Testing Guide. https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Client_Side_Testing/05-Testing_for_CSS_Injection
 
-SUMBER PENDUKUNG TEKNIS
+W3Schools. (n.d.). *CSS flex container*. https://www.w3schools.com/css/css3_flexbox_container.asp
 
-5. MDN - CSS Flexible Box Layout
-   https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout
+W3Schools. (n.d.). *CSS flex items*. https://www.w3schools.com/css/css3_flexbox_items.asp
 
-6. W3C - CSS Flexible Box Layout Module Level 1
-   https://www.w3.org/TR/css-flexbox/
+W3Schools. (n.d.). *CSS flexbox / flexbox intro*. https://www.w3schools.com/css/css3_flexbox.asp
 
-7. Can I Use - CSS Flexible Box Layout Module
-   https://caniuse.com/flexbox
+W3Schools. (n.d.). *CSS responsive flexbox*. https://www.w3schools.com/css/css3_flexbox_responsive.asp
 
-8. OWASP - CSS Injection
-   https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Client_Side_Testing/05-Testing_for_CSS_Injection
-
-9. MDN - Content-Security-Policy: style-src
-   https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/style-src
+World Wide Web Consortium. (n.d.). *CSS Flexible Box Layout Module Level 1*. https://www.w3.org/TR/css-flexbox
