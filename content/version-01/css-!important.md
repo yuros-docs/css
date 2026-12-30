@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "CSS !important"
 group: "CSS"
-sorts: 167
-terms: "programing"
+sorts: 56
+terms: "Styling"
 owner: Mutia Irzaini Rahma
 description: "Penggunaan aturan !important untuk menaikkan prioritas deklarasi CSS"
 ---
