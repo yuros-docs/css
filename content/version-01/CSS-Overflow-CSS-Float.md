@@ -2,7 +2,7 @@
 date: 2026-12-27T13:00:00+07:00
 title: "CSS Overflow dan CSS Float"
 group: "CSS"
-sorts: 31 & 32
+sorts: 31
 terms: "markup language"
 owner: Refa Medina
 description: "Dokumentasi 5 contoh CSS Overflow dan CSS Float"
