@@ -233,9 +233,29 @@ CSS Position pada dasarnya hanya mengatur letak elemen, bukan mengamankan isi ha
 - `sticky` akan menempel setelah mencapai batas scroll yang ditentukan.
 - `top`, `right`, `bottom`, dan `left` digunakan untuk mengatur jarak posisi.
 
+## Spesifications
+
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Nama properti | `position` |
+| Sintaks | `static \| relative \| absolute \| fixed \| sticky \| initial \| inherit` |
+| Nilai bawaan | `static` |
+| Diwariskan | Tidak |
+| Dapat dianimasikan | Tidak |
+| Versi | CSS2 (`sticky` ditambahkan kemudian) |
+
 ## Compability
 
-Properti `position` didukung oleh browser modern seperti Google Chrome, Mozilla Firefox, Microsoft Edge, dan Safari. Perilaku `sticky` dapat dipengaruhi oleh pengaturan scroll pada elemen induknya.
+| Teknologi | Versi Minimum/Dukungan | Keterangan |
+| --- | --- | --- |
+| Google Chrome | 1.0 | Versi awal yang mendukung penuh |
+| Microsoft Edge/IE | 7.0 (`sticky`: Edge 16) | Angka lama merujuk pada Internet Explorer |
+| Mozilla Firefox | 1.0 | Versi awal yang mendukung penuh |
+| Safari | 1.0 | Versi awal yang mendukung penuh |
+| Opera | 4.0 | Versi awal yang mendukung penuh |
+| HTML | Didukung | Diterapkan pada elemen HTML |
+| JavaScript | Didukung | Diubah melalui `element.style.position` |
+| Flexbox dan Grid | Didukung | Dapat digunakan pada item flex dan grid 
 
 
 ## Reference
