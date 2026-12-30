@@ -1,12 +1,13 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T08:55:00+07:00.
 title: "CSS: Scale"
 group: "CCS 2D Transforms"
 sorts: 65
-terms: "programing"
-owner: "Shalwa Hilma"
-description: "Fungsi scale(), scaleX(), dan scaleY() untuk mengubah ukuran elemen menggunakan CSS."
+terms: "styling"
+owner: "shalwa hilma"
+description: "fungsi scale(), scaleX(), dan scaleY() untuk mengubah ukuran elemen menggunakan CSS."
 ---
+
 ## General
 
 Fungsi `scale()` digunakan untuk memperbesar atau memperkecil ukuran elemen. Nilai pertama digunakan untuk mengatur lebar, sedangkan nilai kedua digunakan untuk mengatur tinggi. Nilai 1 menunjukkan ukuran asli elemen.
@@ -77,9 +78,36 @@ div {
 }
 ```
 
+## Security and Privacy
+
+- **Tampilan Elemen:** Fungsi scale() hanya mengubah ukuran tampilan elemen, bukan ukuran asli konten di dalam dokumen.
+- **Informasi Konten:** Jangan menggunakan transformasi scale() sebagai cara untuk menyembunyikan informasi penting.
+- **Keterbacaan:** Perhatikan ukuran elemen agar teks dan informasi tetap mudah dibaca.
+- **Tampilan Responsif:** Sesuaikan ukuran elemen agar tidak mengganggu tampilan halaman pada berbagai ukuran layar.
+- 
 ## Technical Summary
 
-Melalui properti `transform` fungsi materi diterapkan dan menjelaskan penggunaan fungsi transformasi CSS
+Melalui properti transform fungsi materi diterapkan dan menjelaskan penggunaan fungsi transformasi CSS
+
+## Spesifications
+
+- Bahasa: CSS.
+- Jenis transformasi: 2D Transform.
+- Properti: `transform`.
+- Fungsi: `scale()`, `scaleX()`, dan `scaleY()`.
+- Parameter: Nilai angka (number).
+- Sumbu transformasi: X dan Y.
+- Nilai 1: Ukuran asli elemen.
+- Nilai lebih dari 1: Memperbesar elemen.
+- Nilai antara 0 dan 1: Memperkecil elemen.
+
+## Compability
+
+| Teknologi | Keterangan |
+|---|---|
+| HTML | Transformasi diterapkan pada elemen HTML. |
+| CSS | Menggunakan properti `transform` untuk mengubah ukuran elemen. |
+| Browser | Digunakan untuk menampilkan hasil transformasi CSS pada halaman web. |
 
 ## Reference
 
