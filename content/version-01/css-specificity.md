@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "CSS Specificity (CSS Specificity and CSS Specificity Hierachy)"
 group: "CSS"
-sorts: 164, 165 
-terms: "programing"
+sorts: 55 
+terms: "Styling"
 owner: Mutia Irzaini Rahma
 description: "Cara CSS menentukan aturan yang berlaku melalui specificity dan hierarkinya"
 ---
