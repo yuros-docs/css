@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 20:32:00 +0700
+date: 2026-12-24T09:00:00+07:00
 title: css-min-max-height-width
 group: css
 sorts: 14
