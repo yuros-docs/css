@@ -1,9 +1,9 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "CSS Grid Kontainer (Tracks, Gaps, Align)"
-group: CSS
+group: "CSS"
 sorts: 92
-terms: "programming"
+terms: "styling"
 owner: Naura Tsabita
 description: "menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid tentang Grid kontainer yang didalam nya terdapat Tracks, Gaps, Align."
 ---
@@ -255,12 +255,13 @@ CSS Grid Container memiliki spesifikasi teknis dalam mengatur baris, kolom, jara
 
 ##  Compability
 
-dapat digunakan di
-- Google Chrome
-- Mozilla Firefox
-- Microsog=ft Edge
-- Safari
-- Opera
+| Browser | Compatibility |
+|---|---|
+| Google Chrome | Mendukung CSS Grid. |
+| Mozilla Firefox | Mendukung CSS Grid. |
+| Microsoft Edge | Mendukung CSS Grid. |
+| Safari | Mendukung CSS Grid. |
+| Opera | Mendukung CSS Grid. |
 
 ## Reference
 
