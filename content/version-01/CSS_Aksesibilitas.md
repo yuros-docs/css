@@ -1,18 +1,18 @@
 ---
-tanggal: 26 Desember 2026
-judul: CSS Aksesibilitas
-kelompok: ""
-jenis: 5
-ketentuan: pemograman
-pemilik: Raisha Robiatus Sholihah
-keterangan: Penjelasan CSS Aksesibilitas beserta contoh kode
+date: 2026-12-26T13:00:00+07:00
+title: "CSS Accessibility"
+group: "CSS"
+sorts: 55
+terms: "Markup Language"
+owner: Raisha Robiatus Sholihah
+description: "Penjelasan CSS Accessibility beserta contoh kode"
 ---
 
-#### General ####
+## General ##
 
 Aksesibilitas CSS adalah cara mengatur tampilan website agar nyaman dan mudah digunakan oleh semua orang, termasuk penyandang disabilitas seperti pengguna dengan gangguan penglihatan, buta warna, sensitivitas terhadap gerakan, atau pengguna yang hanya mengandalkan *keyboard* dan *screen reader*. Website yang aksesibel ditandai dengan warna yang kontras, teks yang terbaca jelas, fokus yang terlihat, struktur HTML yang semantik, serta animasi yang menghormati preferensi pengguna.
 
-#### Attribute ####
+## Attribute ##
 
 * **Kontras Warna**: Menggunakan kombinasi `background-color` dan `color` yang jelas berbeda (misalnya latar `#ffffff` dengan teks `#000000` memiliki rasio kontras 21:1).
 * **Tipografi Nyaman**: Memakai `font-family` sederhana (seperti `Arial, sans-serif`), `font-size: 1rem;` yang mengikuti pengaturan browser, dan `line-height: 1.6;` agar jarak baris lega.
@@ -20,9 +20,9 @@ Aksesibilitas CSS adalah cara mengatur tampilan website agar nyaman dan mudah di
 * **HTML Semantik**: Menggabungkan CSS dengan tag yang sesuai fungsinya seperti `<nav>` dan `<aside>` agar mudah dipahami pembaca layar.
 * **Preferensi Gerakan**: Menggunakan `@media (prefers-reduced-motion: reduce)` untuk mematikan animasi dan transisi bagi pengguna yang mengaktifkan pengurangan gerakan di perangkatnya.
 
-#### Example ####
+## Example ##
 
-##### code snipet 1 #####
+### code snipet 1 ###
 ```
 Contoh kontras warna tinggi:
 
@@ -34,7 +34,7 @@ Contoh kontras warna tinggi:
 Teks putih di atas latar biru tua sangat jelas dan mudah dibaca.
 ```
 
-##### code snipet 2 #####
+### code snipet 2 ###
 ```
 Contoh pengaturan teks yang nyaman dibaca:
 
@@ -47,7 +47,7 @@ p {
 Menggunakan huruf tanpa kait yang sederhana, ukuran fleksibel (`rem`), dan jarak baris yang lega.
 ```
 
-##### code snipet 3 #####
+### code snipet 3 ###
 ```
 Contoh indikator fokus yang terlihat pada kolom input:
 
@@ -63,7 +63,7 @@ Contoh indikator fokus yang terlihat pada kolom input:
 Garis biru tua memberikan penanda jelas saat kolom sedang aktif.
 ```
 
-##### code snipet 4 #####
+### code snipet 4 ###
 ```
 Contoh menu dengan HTML semantik:
 
@@ -80,7 +80,7 @@ Contoh menu dengan HTML semantik:
 Tag `<nav>` membantu *screen reader* mengenali area navigasi.
 ```
 
-##### code snipet 5 #####
+### code snipet 5 ###
 ```
 Contoh mengurangi gerakan sesuai preferensi pengguna:
 
@@ -95,23 +95,23 @@ Contoh mengurangi gerakan sesuai preferensi pengguna:
 Efek pembesaran dan transisi otomatis dimatikan jika pengguna meminta pengurangan gerakan.
 ```
 
-#### Security and Privacy ####
+## Security and Privacy ##
 
 * Media query `prefers-reduced-motion` membaca preferensi sistem operasi secara lokal di sisi *client* untuk keperluan kenyamanan visual. Pengembang perlu bijak karena pembacaan banyak preferensi sistem secara bersamaan berpotensi dimanfaatkan dalam teknik *browser fingerprinting*.
 
-#### Technical Summary ####
+## Technical Summary ##
 
 * Penggunaan satuan relatif (`rem`) memungkinkan ukuran huruf otomatis membesar atau mengecil sesuai pengaturan *default* browser pengguna (umumnya `1rem = 16px`).
 * *Pseudo-class* `:focus` dan properti `outline` sangat krusial bagi navigasi berbasis *keyboard* (tombol `Tab`) agar pengguna selalu mengetahui elemen mana yang sedang aktif.
 * Penempatan properti `animation: none !important;` dan `transition: none !important;` di dalam `@media (prefers-reduced-motion: reduce)` memastikan semua efek gerak berhenti saat diminta oleh sistem operasi.
 
-#### Spesifications ####
+## Spesifications ##
 
 * **Web Content Accessibility Guidelines (WCAG) 2.1 / 2.2 (W3C)**: Standar internasional untuk rasio kontras warna, tipografi, dan navigasi fokus.
 * **Media Queries Level 5 (W3C)**: Mendefinisikan *media feature* `prefers-reduced-motion`.
 * **HTML Living Standard (WHATWG)**: Mendefinisikan elemen semantik seperti `<nav>`, `<aside>`, dan `<label>`.
 
-#### Compability ####
+## Compability ##
 
 | Fitur Aksesibilitas | Browser Modern | Screen Reader / Keyboard |
 | ----- | ----- | ----- |
@@ -119,5 +119,5 @@ Efek pembesaran dan transisi otomatis dimatikan jika pengguna meminta penguranga
 | `:focus` & `outline` | Didukung penuh | Wajib untuk navigasi tombol `Tab` |
 | `@media (prefers-reduced-motion)` | Didukung penuh | Menyesuaikan otomatis dengan OS pengguna |
 
-#### Reference ####
+## Reference ##
 W3Schools. (t.t.). CSS accessibility. Diakses 26 Desember 2026, dari https://www.w3schools.com/css/css_accessibility.asp
