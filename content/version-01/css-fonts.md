@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "CSS Fonts"
-Group: "CSS"
-Sorts: 17
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
+date: 2026-12-28
+title: "CSS Fonts"
+group: "CSS"
+sorts: 17
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi penggunaan properti CSS Fonts meliputi jenis huruf, gaya, ukuran, font eksternal, dan penulisan singkat."
 ---
 
 ## General
@@ -22,29 +22,51 @@ Beberapa properti utama dalam modul CSS Fonts meliputi:<br>
 
 ## Example
 
-Conain of example of code
+### code snippet 1
+```css
+.teks-sans {
+  font-family: Arial, Helvetica, sans-serif;
+}
+```
 
-###  Contoh 1
-![CSS-Fonts 1](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts1.png)
+### code snippet 2
+```css
+.teks-miring-tebal {
+  font-style: italic;
+  font-weight: bold;
+}
+```
 
-###  Contoh 2
-![CSS-Fonts 2](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts2.png)
+### code snippet 3
+```css
+.judul-besar {
+  font-size: 32px;
+}
+```
 
-###  Contoh 3
-![CSS-Fonts 3](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts3.png)
+### code snippet 4
+```css
+.paragraf-standar {
+  font-size: 1.125rem;
+}
+```
 
-###  Contoh 4
-![CSS-Fonts 4](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts4.png)
+### code snippet 5
+```css
+.font-ringkas {
+  font: italic bold 18px Georgia, serif;
+}
+```
 
-###  Contoh 5
-![CSS-Fonts 5](https://github.com/fais-lib/remed-algo/blob/main/css/images/css-fonts5.png)
+## Security and Privacy
+• Pelacakan Pihak Ketiga (Google Fonts): Memuat font eksternal dari server pihak ketiga secara otomatis mengirimkan alamat IP dan informasi User-Agent pengunjung ke penyedia layanan font. Untuk menjaga privasi pengguna (seperti kepatuhan GDPR), disarankan mengunduh berkas font dan menghostingnya secara mandiri (self-hosted) menggunakan aturan @font-face.<br>
+• Keamanan Integritas Sumber Daya: Selalu gunakan protokol https:// saat memanggil lembar gaya font eksternal untuk mencegah penyisipan kode berbahaya (Man-in-the-Middle attack).
 
 ## Technical Summary
 • Mekanisme Fallback: Browser membaca nilai font-family dari kiri ke kanan. Jika font pertama tidak terpasang di sistem operasi pengguna, browser akan mencoba font berikutnya hingga menemukan yang tersedia, dengan nama keluarga generik (generic family) wajib diletakkan di urutan paling akhir.<br>
 • Skala Ukuran Relatif: Penggunaan satuan rem (root em) merujuk langsung pada ukuran font elemen <html> (default 16px), sehingga memudahkan penskalaan antarmuka tanpa terpengaruh pewarisan ukuran dari elemen induknya.
 
 ## Spesifications
-
 • CSS Fonts Module Level 3 — W3C Recommendation (Spesifikasi standar untuk pemilihan font dasar, ketebalan, gaya, dan ukuran).<br>
 • CSS Fonts Module Level 4 — W3C Working Draft (Penambahan dukungan untuk variable fonts dan kontrol tipografi lanjutan).
 
@@ -59,5 +81,4 @@ Conain of example of code
 | `font` (Shorthand) | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh | Didukung Penuh |
 
 ## Reference
-
 • Refsnes Data. (2026). CSS Fonts. W3Schools. w3schools.com<br>
