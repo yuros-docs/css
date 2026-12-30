@@ -1,13 +1,13 @@
 ---
-date: 2026-12-28
-title: CSS Grid item (Grid item named, grid item order)
-group: CSS
-sorts: 2
-terms: programming
+date: 2026-12-28T09:00:00+07:00
+title: "CSS Grid item (Grid item named, grid item order)"
+group: "CSS"
+sorts: 93
+terms: "programming"
 owner: Naura Tsabita
-description: menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid tentang Grid kontainer yang didalam nya terdapat grid item named dan grid item order
+description: "menjelaskan bahasa pemrograman mengenai CSS bagian CSS Grid tentang Grid kontainer yang didalam nya terdapat grid item named dan grid item order"
 ---
-# General
+## General
 Item grid ini merupakan elemen yang berada di dalam kontainer grid. bagian ini digunakan untuk mengatur elemen letak setiap elemen supaya susunannya sesuai dengan tampilan yang diinginkan.
 
 pengaturan item grid bisa dilakukan dengan menentukan posisi elemen pada kolom dan baris. selain itu, satu elemen juga bisa dibuat menempati beberapa kolom atau baris sekaligus. nah di item grid ini memiliki pengaturan untuk memberikan nama pada area dan mengubah urutan tampilan elemen.
@@ -17,8 +17,8 @@ lalu di dalam Item grid ini terdapat dua bagian
 - **item grid bernama** merupakan cara untuk memberikan nama pada item grid agar setiap elemen dapat ditempatkan pada area tertentu sesuai dnegan nama yang sudah ditentukan.
 - **Urutan item grid** adalah pengaturan untuk menentukan urutan tampilnya item grid di dalam kontainer gird menggunakan properti `order`.
 
-# Attribute
-## Item Grid
+## Attribute
+### Item Grid
 1. **grid-column-start** untuk menentukan garis kolom tempat sebuah elemen mulai ditempatkan.
 2. **grid-column-end** dapat menentukan garis kolom tempat sebuah elemen berhenti atau berakhir.
 3. **grid-column** bisa digunakan untuk mengatur posisi awal dan akhir elemen pada kolom dalam satu penulisan.
@@ -26,15 +26,16 @@ lalu di dalam Item grid ini terdapat dua bagian
 5. **grid-row-end** dapat menentukan batas akhir posisi elemen pada baris grid.
 6. **grid-row** digunakan untuk mengatur posisi awal dan akhir elemen pada baris dalam satu penulisan.
 
-## Item grid bernama
+### Item grid bernama
 1. **grid-area** dapat digunakan untuk memberikan nama pada Grid Item agar dapat dipanggil berdasarkan nama tersebut
 2. **grid-template-areas** dapat digunakan untuk menentukan susunan area pada kontainer grid dengan menggunakan nama yang sudah diberikan pada item grid.
 
-## Urutan item grid
+### Urutan item grid
 1. **order** dapat digunakan untuk menentukan urutan tampilan item grid.
 
-# Contoh
-## Mengatur posisi elemen pada kolom
+## Example
+
+### code snipet 1
 ```
 .container {
     display: grid;
@@ -50,7 +51,7 @@ lalu di dalam Item grid ini terdapat dua bagian
 
 pada kode tersebut, container dibuat menjadi tiga kolom. Pada bagian item1, digunakan grid-column-start dan grid-column-end untuk menentukan posisi elemen. Angka 1 menunjukkan garis awal kolom, sedangkan angka 3 menjadi batas akhirnya. Jadi, item1 akan mengambil tempat dari kolom pertama sampai kolom kedua
 
-## Mengatur posisi elemen pada baris
+### code snipet 2
 ```
 .container {
     display: grid;
@@ -66,7 +67,7 @@ pada kode tersebut, container dibuat menjadi tiga kolom. Pada bagian item1, digu
 
 kode ini menjelaskan bahwa container dibagi menjadi dua kolom. Elemen item1 kemudian diatur menggunakan grid-row-start dan grid-row-end. Nilai 1 menunjukkan garis awal baris, sedangkan nilai 3 menunjukkan batas akhirnya. Artinya, elemen tersebut menggunakan ruang dari baris pertama sampai baris kedua.
 
-## Menggabungkan pengaturan kolom dan baris
+### code snipet 3
 ```
 .container {
     display: grid;
@@ -82,7 +83,7 @@ kode ini menjelaskan bahwa container dibagi menjadi dua kolom. Elemen item1 kemu
 
 kode tersebut menggunakan grid-column dan grid-row secara bersamaan. Pada grid-column, angka 1 menunjukkan titik awal kolom, sedangkan span 2 berarti elemen mengambil ruang dua kolom. Hal yang sama berlaku pada grid-row, yaitu elemen dimulai dari baris pertama dan menggunakan dua baris. Jadi, satu elemen bisa dibuat lebih besar dengan mengatur ruang kolom dan baris sekaligus.
 
-## Memberikan nama pada item grid
+### code snipet 4
 ```
 .container {
     display: grid;
@@ -112,7 +113,7 @@ kode tersebut menggunakan grid-column dan grid-row secara bersamaan. Pada grid-c
 
 pada kode ini setiap bagian halaman diberi nama seperti header, menu, konten, dan footer. Nama tersebut ditulis terlebih dahulu di dalam grid-template-areas untuk menentukan susunan area yang akan digunakan. Setelah itu, masing-masing elemen dihubungkan dengan nama tadi melalui grid-area.
 
-## Mengatur urutan tampilan elemen
+### code  snipet 5
 ```
 .container {
     display: grid;
@@ -139,13 +140,16 @@ pada kode ini setiap bagian halaman diberi nama seperti header, menu, konten, da
 
 kode tersebut menggunakan properti order dipakai untuk mengubah urutan tampilnya setiap kotak. Angka yang diberikan menunjukkan urutan elemen, dimulai dari angka paling kecil.
 
-# Keamanan dan privasi 
+## Security and Privacy
 pada item grid hanya digunakan untuk mengatur tampilan elemen pada halaman web, seperti posisi, ukuran, dan urutannya. Jadi, properti ini tidak digunakan untuk mengambil atau menyimpan data pribadi pengguna. Hal yang perlu diperhatikan ada pada penggunaan order, karena urutan elemen yang terlihat di layar bisa berbeda dengan urutan aslinya di HTML. Kalau susunannya tidak diperhatikan, pengguna yang menggunakan screen reader bisa kesulitan mengikuti informasi yang ditampilkan.
 
-# Ringkasan teknis
+## Technical Summary
 Ada beberapa properti yang bisa digunakan, seperti `grid-column` untuk mengatur posisi elemen pada kolom dan `grid-row` untuk mengatur posisinya pada baris. Kemudian, `grid-area` digunakan untuk memberikan nama pada area elemen, sedangkan `grid-template-areas` mengatur susunan area tersebut. Jika ingin mengubah urutan tampilnya elemen, bisa menggunakan properti `order`.
 
-# Kompatibilitas
+## Spesifications
+Pada java CSS Grid Item tidak memiliki spesifikasi khusus.
+
+## Compability
 dapat digunakan di
 
 - Google Chrome
@@ -154,6 +158,6 @@ dapat digunakan di
 - Safari
 - dan Opera
 
-# Refrensi
+## Reference
 - W3Schools. (n.d.). *CSS grid items*. https://www.w3schools.com/css/css_grid_item.asp
 - W3Schools. (n.d.). *CSS grid items - Order*. https://www.w3schools.com/css/css_grid_item_order.asp
