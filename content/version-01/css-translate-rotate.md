@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29
-title: "CSS: Translate dan Rotate"
+date: 2026-12-29T09:15:00+07:00
+title: "CSS: translate dan rotate"
 group: "CSS 2D Transforms"
 sorts: 65
-terms: "programing"
-owner: "Shalwa Hilma"
-description: "Fungsi translate() / rotate() untuk menggeser serta memutar elemen menggunakan CSS."
+terms: "styling"
+owner: "shalwa hilma"
+description: "fungsi translate() / rotate() untuk menggeser serta memutar elemen menggunakan CSS."
 ---
 ## General
 
@@ -80,13 +80,30 @@ div {
 **Catatan:** 
 Nilai negatif pada `translate()` menggeser elemen ke kiri atau ke atas. Pada `rotate()`, nilai negatif menghasilkan putaran berlawanan arah jarum jam.
 
+## Security and Privacy
+
+Fungsi translate() dan rotate() hanya mengubah tampilan dan posisi elemen pada halaman web. Penggunaannya tidak secara langsung mengumpulkan atau menyimpan data pribadi. Namun, pastikan transformasi tidak menutupi informasi penting atau mengganggu penggunaan halaman web.
+
 ## Technical Summary
 
 Fungsi transformasi diterapkan melalui properti `transform`. dan menjelaskan penggunaan fungsi transformasi CSS.
 
 ## Spesifications
 
+Fungsi translate() dan rotate() merupakan bagian dari spesifikasi CSS Transforms Module Level 1. Fungsi translate() menggunakan nilai panjang atau persentase untuk menentukan pergeseran, sedangkan rotate() menggunakan nilai sudut, misalnya deg.
+
 ## Compability
+
+Fungsi `translate()` dan `rotate()` pada properti `transform`
+didukung oleh berbagai browser modern.
+
+| Browser | Dukungan |
+|---|---|
+| Google Chrome | Didukung |
+| Mozilla Firefox | Didukung |
+| Microsoft Edge | Didukung |
+| Safari | Didukung |
+| Opera | Didukung |
 
 ## Reference
 
