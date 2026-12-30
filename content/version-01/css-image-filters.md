@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: "CSS Image Filters"
-group: "CSS Advanced"
-sorts: 2
-terms: "programming"
+title: "css image filters"
+group: "css advanced"
+sorts: 73
+terms: "styling"
 owner: Laras Kinanthi Annanto
-description: "Memberi efek visual pada gambar dengan elemen filter di CSS "
+description: "memberi efek visual pada gambar dengan elemen filter di CSS "
 ---
 
 ## General
@@ -179,14 +179,14 @@ Mengubah gambar menjadi warna sepia (warna hangat dan lebih coklat/kuning).
 blur
 ```css
 img {
-  filter: blus(4px);
+  filter: blur(4px);
 }
 ```
 ###  code snipet 2
 brightness
 ```css
 img {
-   filter: brightness(150%)
+   filter: brightness(150%);
 }
 ```
 ###  code snipet 3
@@ -198,7 +198,7 @@ img {
 ###  code snipet 4
 ```css
 img { 
-  filter: sepia(60%)
+  filter: sepia(60%);
 }
 ```
 ###  code snipet 5
@@ -208,16 +208,21 @@ img {
 }
 ```
 ## Security and Privacy
-Contain of information about security and privacy
+Filter css hanya ubah tampilan aja, file gambar aslinya tetep sama. Jadi blur jangan digunakan buat menyembunyikan informasi rahasia.
 
 ## Technical Summary
-Contain of information about tecnical things
+Properti `filter` diberi satu fungsi efek, misal `blur()` atau `sepia()` lalu terapkan ke elmen seperti `<img>`.
 
 ## Spesifications
-Contain of information about technology spesification
+bagian css, nilainya berupa `px`, `%`, angka, atau `deg`, tergantung fungsi.
 
 ## Compability
-Properto `filter` sudah didukung luas oleh browser modern sejak September 2016, walaupun sebagian fiturnya berbeda tingkat dengan dukungannya.
+| Browser | Dukungan `filter` |
+| --- | --- | 
+| Chrome | Didukung |
+| Edge | Didukung |
+| Firefox | Didukung |
+| Safari | Didukung |
 
 ## Reference
 ref 1 : W3Schools. (n.d). *CSS image filter*. https://www.w3schools.com/css/css3_image_filters.asp
