@@ -148,13 +148,13 @@ img {
 ```
 
 ## Security and Privacy
-Contain of information about security and privacy
+-
 
 ## Technical Summary
-Contain of information about technology spesification
+-
 
 ## Spesifications
-Contain of information about technology spesification
+-
 
 ## Compatibility
 `object-fit` didukung browser utama sejak januari 2020
