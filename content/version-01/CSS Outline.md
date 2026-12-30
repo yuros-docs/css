@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: CSS Outline (Outline style, width, color, shorthand, dan offset)
 group: CSS
 sorts: 17
-terms: programing
+terms: stylesheet language
 owner: Aliffia Fitri Syaqillah
 description: Membahas properti CSS Outline untuk mengatur bentuk, ketebalan, warna, dan jarak garis luar elemen.
 ---
