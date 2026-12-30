@@ -1,9 +1,9 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "CSS Dropdowns"
-group: 3C
+group: CSS
 sorts: 1
-terms: "programing"
+terms: "styling"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Menu yang muncul saat ditunjuk"
 ---
@@ -65,5 +65,4 @@ CSS dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). CSS dropdowns. https://www.w3schools.com/css/css_dropdowns.asp
