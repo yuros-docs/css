@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Navigation Bars"
 group: CSS
 sorts: 41
-terms: "programing"
+terms: "styling"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Dasar membuat navigation bar"
 ---
@@ -83,5 +83,4 @@ dikembangkan dengan standar W3C dalam bentuk modul-modul terpisah.
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1: W3Schools. (n.d.). *CSS navigation bars*. (https://www.w3schools.com/css/css_navbar.asp)
