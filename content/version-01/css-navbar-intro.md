@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "CSS Navigation Bars"
-group: 3C
-sorts: 1
+group: CSS
+sorts: 41
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Dasar membuat navigation bar"
