@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T07:45:00+07:00.
+date: 2026-12-29T07:45:00+07:00
 title: "CSS: Skew dan Matrix"
 group: "CSS 2D Transforms"
 sorts: 65
