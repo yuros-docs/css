@@ -1,20 +1,18 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09.00+07.00
 title: CSS HSL and HSLA Colors
 group: CSS
 sorts: 7
-terms: CSS colors, HSL, HSLA, hue, saturation, lightness, alpha, opacity
+terms: Styling
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai penggunaan HSL dan HSLA buat nentuin warna dan ngatur tingkat kecerahan dan transparasi dalam CSS
 ---
 
 
-# General
-
-## 1. Pengertian CSS HSL and HSLA Colors
+## General
 HSL merupakan salah satu format penulisan warna dalam CSS. HSL itu singkatan dari Hue, Saturation, dan Lightness. Nah 3 itu buat nentuin warna berdasarkan jenis warna, tingkat kejenuhan, dan tingkat kecerahan. Hue menunjukkan jenis warna yang ditentukan berdasarkan derajat pada lingkaran warna dari 0 sampai 360. Nilai 0 atau 360 menunjukkan merah, 120 menunjukkan hijau, dan 240 menunjukkan biru.
 
-## 2. HSL Value
+### 2. HSL Value
 HSL memudahkan pengaturan warna karena setiap bagian punya fungsi yang berbeda. 
 Contoh:
 
@@ -24,27 +22,27 @@ h1 {
 }
 ```
 
-## 3. Saturation
+### 3. Saturation
 saturation digunakan untuk mengatur tingkat kejenuhan warna. Semakin tinggi nilainya, semakin kuat warna yang ditampilin.
 
 Kalo saturation bernilai 100%, warna akan terlihat penuh. Kalo nilainya diturunin menjadi 50%, warna akan terlihat lebih pudar. Pas nilainya 0%, warna akan berubah menjadi abu-abu
 
-## 4. Lightness
+### 4. Lightness
 lightness buat mengatur seberapa terang atau gelap suatu warna.
 
 Nilai 0% menghasilkan warna hitam, kalo 100% menghasilkan warna putih. Nilai 50% berada di antara keduanya dan menampilkan warna dengan tingkat kecerahan normal
 
-## 5. Shades of Gray
+### 5. Shades of Gray
 warna abu-abu bisa dibuat menggunakan HSL dengan mengatur hue menjadi 0 dan saturation menjadi 0%. Abis itu, nilai lightness bisa diubah untuk mendapatkan berbagai tingkat warna abu-abu
 
-## 6. HSLA Value
+### 6. HSLA Value
 HSLA merupakan pengembangan dari HSL yang punya tambahan alpha channel untuk mengatur transparansi warna.
 
 Penulisannya menggunakan fungsi `hsla(hue, saturation, lightness, alpha)`.
 
 Nilai alpha berada antara 0.0 sampai 1.0. Nilai 0.0 membuat warna sepenuhnya transparan, sedangkan 1.0 membuat warna tidak transparan.
 
-# Attribute
+## Attribute
 - HSL: format warna berdasarkan Hue, Saturation, dan Lightness 
 - HSLA: Format HSL dengan tambahan alpha channel
 - Hue: Menentukan jenis warna berdasarkan derajat 
@@ -59,9 +57,9 @@ Nilai alpha berada antara 0.0 sampai 1.0. Nilai 0.0 membuat warna sepenuhnya tra
 - 0% Lightness: Menghasilkan warna hitam 
 - 100% Lightness: Menghasilkan warna putih
 
-# Example
+## Example
 
-## Code Snippet 1 
+### Code Snipet 1 
 HSL Red
 ```css
 h1 {
@@ -69,7 +67,7 @@ h1 {
 }
 ```
 
-## Code Snippet 2 
+### Code Snipet 2 
 mengatur saturation
 ```css
 h1 {
@@ -89,7 +87,7 @@ p {
 }
 ```
 
-## Code Snippet 3
+### Code Snipet 3
 mengatur lightness
 ```css
 h1 {
@@ -113,7 +111,7 @@ p {
 }
 ```
 
-## Code Snippet 4
+### Code Snipet 4
 shades of gray
 ```css
 h1 {
@@ -137,7 +135,7 @@ p {
 }
 ```
 
-## Code Snippet 5
+### Code Snipet 5
 HSLA dengan transparasi
 ```css
 div {
@@ -145,25 +143,27 @@ div {
 }
 ```
 
-# Security and Privacy
+## Security and Privacy
 Penggunaan HSL dan HSLA tidak secara langsung berhubungan dengan keamanan informasi pribadi. Tapi, pemilihan warna tetap perlu diperhatikan biar halaman web gampang digunakan dan informasi bisa dibaca dengan nyaman.
 
 Warna teks memiliki perbedaan yang cukup jelas dengan warna latar belakang. Penggunaan transparansi juga jangan sampai membuat informasi penting sulit dibaca oleh pengguna.
 
+## Spesification
+tidak ditemukan
 
-# Technical Summary
+## Technical Summary
 HSL merupakan format warna CSS yang terdiri dari Hue, Saturation, dan Lightness. Hue menentukan jenis warna, saturation mengatur tingkat kejenuhan, sedangkan lightness mengatur tingkat kecerahan.
 
 HSLA memiliki tambahan alpha channel yang digunakan untuk mengatur transparansi. Kedua format tersebut dapat digunakan untuk mengatur warna berbagai elemen pada halaman web.
 
-# Compatibility
+## Compatibility
 HSL dan HSLA bisa digunakan bersama berbagai properti CSS untuk mengatur warna elemen pada halaman web.
 
 Keduanya bisa diterapkan pada properti `color` buat mengatur warna tulisan, `background-color` buat mengatur latar belakang, dan `border-color` buat mengatur warna garis tepi.
 
 HSL dan HSLA juga bisa digunakan pada berbagai elemen HTML seperti heading, paragraf, div, tombol, dan bagian halaman lainnya.
 
-# Reference
+## Reference
 W3Schools. (n.d.). *CSS HSL and HSLA Colors*. Retrieved December 28, 2026, from https://www.w3schools.com/css/css_colors_hsl.asp
 
 
