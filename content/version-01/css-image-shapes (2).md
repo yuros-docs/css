@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: "CSS Image Shapes"
-group: "CSS Advanced"
+title: "css image shapes"
+group: "css advanced"
 sorts: 1
-terms: "programing"
+terms: "styling"
 owner: Laras Kinnanthi Annanto
-description: "Membentuk gambar menjadi limgkaran, elips, dan poligon dengan CSS"
+description: "membentuk gambar menjadi limgkaran, elips, dan poligon dengan css"
 ---
 
 ## General
@@ -95,7 +95,7 @@ img {
 belah ketupat
 ```css 
 img {
-  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%;
 }
 ```
 ###  code snipet 5
@@ -107,17 +107,22 @@ img {
   shape_outside :circle (45%);
 }
 ```
+
 ## Security and Privacy
-Contain of information about security and privacy
+`clip-path` hanya menyembunyikan bagian gambar secara visual. file gambar asli tetep dikirim utuh ke browser dan dapat di unduh, jadi jangan gunakan teknik ini untuk menyembunyikan informasi sensitif. potong atau sensor gambar tersebut sebelum diunggah.
 
 ## Technical Summary
-Contain of information about tecnical things
+Properti `clip-path` nentuin area elemen yang terlihat menggunakan bentuk `circle()`, `ellipse()`, atau `polygon()`. Properti `shape-outside` mengatur aliran teks disekitar elemen tanpa memotong gambarnya sehingga keduanya sering dipakai bersama.
 
 ## Spesifications
-Contain of information about technology spesification
+fungsi `circle()` menerima satu radius dan posisi titik tengah, sedangkan `ellipse()` menerima radius horizontal, radius vertikal, dan posisi titik tengah. fungsi `polygon()` menerima pasangan koordinat x dan y untuk setiap titik sudut. properti `shape-outside` hanya berpengaruh pada elemen yang menggunakan `float`.
 
-## Compability
-Bentuk dasar CSS dipakai pada `clip-path`, `shape-outside`, dan `offset_path`. Dukungan beberapa bagiannya bisa berbeda antar kamar.
+## Compability 
+| Fitur | Dukungan |
+| --- | --- | 
+| `clip-path` dengan bentuk dasar | Browser modern (Chrome, Edge, Firefox, Safari) | 
+| `shape-outside` | Browser modern, khusu elemen `float` |
+| Internet Explorer | tidak mendukung bentuk dasar tsb |
 
 ## Reference
 - ref 1 : W3Schools. (n.d.), *CSS image shape** https://www.w3schools.com/css/css3_image_shapes.asp.
