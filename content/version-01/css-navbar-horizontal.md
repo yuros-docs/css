@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "CSS Navigation Bar Horizontal"
-group: 3C
-sorts: 1
+group: CSS
+sorts: 41.3
 terms: "programing"
 owner: ALIFIA BUNGA HUMAIRA
 description: "Navigation bar yang tersusun menyamping"
