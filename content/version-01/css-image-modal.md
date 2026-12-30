@@ -188,18 +188,44 @@ modal.onclick = function(event) {
 }
 ```
 
+## Security and Privacy
+
+Meskipun CSS Image Modal berfokus pada presentasi visual di sisi klien (*client-side*), terdapat beberapa aspek keamanan dan privasi yang perlu diperhatikan:
+
+- **XSS (`Cross-Site Scripting`) melalui Teks Caption:** Jika nilai `alt` atau teks *caption* berasal dari input pengguna yang tidak disanitasi, penggunaan `innerHTML` pada JavaScript berpotensi membuka celah injeksi HTML/script. Gunakan `textContent` jika teks hanya berupa string biasa tanpa tag HTML.
+- **Keamanan Sumber Gambar (`src` & Hotlinking):** Pastikan URL gambar (`src`) yang dimuat ke dalam modal berasal dari sumber tepercaya dan mematuhi kebijakan *Content Security Policy* (CSP), khususnya arahan `img-src`.
+- **Privasi Data pada Gambar & Metadata:** Gambar beresolusi tinggi atau gambar yang diunggah pengguna dapat menyimpan metadata sensitif (seperti data lokasi GPS pada file EXIF) atau menampilkan informasi pribadi. Bersihkan metadata sensitif di sisi server sebelum dipublikasikan.
+- **Clickjacking & Stacking Context (`z-index`):** Nilai `z-index` yang sangat tinggi (`1000`) harus dikelola dengan hati-hati agar tidak menimpa elemen peringatan keamanan atau kontrol penting antarmuka, serta pastikan halaman dilindungi dari *clickjacking* menggunakan header keamanan yang sesuai.
+
+## Technical Summary
+
+CSS Image Modal bekerja dengan menyembunyikan kontainer *overlay* (`display: none`) hingga peristiwa klik (`onclick`) pada elemen *thumbnail* memicu perubahan status tampilan menjadi `display: block`. Kontainer modal diposisikan tetap (`position: fixed`) memenuhi *viewport* (`left: 0; top: 0; width: 100%; height: 100%`) dengan latar belakang gelap semi-transparan (`rgba(0, 0, 0, 0.9)`).
+
+Saat modal aktif, skrip menyalin atribut `src` dari gambar *thumbnail* ke elemen gambar di dalam modal (`#img01`) dan menyalin nilai `alt` ke elemen keterangan (`#caption`). Efek visual diperhalus dengan transisi `opacity` dan `transition`, animasi pembesaran melalui `@keyframes zoom`, serta penyesuaian lebar konten pada layar kecil menggunakan `@media` query.
+
+## Spesifications
+
+Berikut ringkasan spesifikasi teknis implementasi CSS Image Modal:
+
+- **Bahasa & Standar:** HTML5, CSS3 (Selectors, Box Model, Positioning, Transitions, Animations, Media Queries), dan JavaScript (DOM Manipulation & Event Handling).
+- **Tata Letak & Posisi:** `position: fixed`, `z-index: 1000`, `overflow: auto`, pemusatan horizontal menggunakan `margin: auto` dan `display: block`.
+- **Warna & Efek Visual:** `rgba(0, 0, 0, 0.9)` untuk overlay, `transition: 0.3s` / `0.6s`, serta animasi keyframe `transform: scale(0)` ke `transform: scale(1)`.
+- **Breakpoint Responsif:** `@media only screen and (max-width: 700px)` untuk menyesuaikan lebar `.modal-content` menjadi `100%` pada layar sempit.
+- **Aksesibilitas & Interaksi:** Mendukung penutupan melalui tombol tutup (`.close`) dan klik pada area latar belakang modal di luar gambar; untuk aksesibilitas yang lebih baik, elemen interaktif dapat dilengkapi atribut ARIA (seperti `role="dialog"`, `aria-modal="true"`, dan tombol `<button>`).
+
 ## Compability
 
-Tabel berikut menunjukkan tingkat kompatibilitas fitur-fitur CSS utama (`position: fixed`, `rgba()`, `@keyframes`, dan `transition`) yang digunakan dalam CSS Image Modal pada berbagai peramban web modern:
+Tabel berikut menunjukkan tingkat kompatibilitas fitur-fitur CSS utama (`position: fixed`, `rgba()`, `@keyframes`, dan `transition`) yang digunakan dalam CSS Image Modal pada berbagai peramban web modern, serta kompatibilitasnya dengan teknologi terkait:
 
-| Fitur CSS | Google Chrome | Mozilla Firefox | Apple Safari | Microsoft Edge | Opera |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `position: fixed` | Versi 1+ | Versi 1+ | Versi 1+ | Versi 12+ | Versi 7+ |
-| `rgba()` | Versi 1+ | Versi 3+ | Versi 3.1+ | Versi 12+ | Versi 10+ |
-| `transition` | Versi 26+ | Versi 16+ | Versi 9+ | Versi 12+ | Versi 12.1+ |
-| `@keyframes` / `animation` | Versi 43+ | Versi 16+ | Versi 9+ | Versi 12+ | Versi 30+ |
-| `@media` queries | Versi 1+ | Versi 3.5+ | Versi 3+ | Versi 12+ | Versi 9+ |
+| Fitur CSS / Teknologi | Google Chrome | Mozilla Firefox | Apple Safari | Microsoft Edge | Opera | Keterangan Kompatibilitas Teknologi Lain |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `position: fixed` | Versi 1+ | Versi 1+ | Versi 1+ | Versi 12+ | Versi 7+ | Kompatibel dengan HTML5 & tata letak responsif; dapat dipengaruhi oleh `transform` pada elemen leluhur (*ancestor*). |
+| `rgba()` | Versi 1+ | Versi 3+ | Versi 3.1+ | Versi 12+ | Versi 10+ | Kompatibel dengan seluruh properti warna CSS3 (seperti `background-color`, `color`, dan `border-color`). |
+| `transition` | Versi 26+ | Versi 16+ | Versi 9+ | Versi 12+ | Versi 12.1+ | Berjalan baik berdampingan dengan CSS *pseudo-classes* (`:hover`, `:focus`) dan perubahan kelas/style via JavaScript. |
+| `@keyframes` / `animation` | Versi 43+ | Versi 16+ | Versi 9+ | Versi 12+ | Versi 30+ | Mendukung akselerasi GPU pada properti `transform` dan `opacity`; dapat dikombinasikan dengan preferensi `prefers-reduced-motion`. |
+| `@media` queries | Versi 1+ | Versi 3.5+ | Versi 3+ | Versi 12+ | Versi 9+ | Mendukung desain *mobile-first* / *responsive web design* di berbagai ukuran layar dan orientasi perangkat. |
 
 ## Reference
 
+- MDN Web Docs. (n.d.). *Using CSS animations*. Mozilla. Diakses pada 28 Desember 2026, dari https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations
 - W3Schools. (n.d.). *How To Create a Modal Image*. W3Schools Online Web Tutorials. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/howto/howto_css_modal_images.asp
