@@ -3,7 +3,7 @@ date: 2026-12-27
 title: "CSS: Skew dan Matrix"
 group: "CSS 2D Transforms"
 sorts: 65
-terms: "programing"
+terms: "styling"
 owner: "Shalwa Hilma"
 description: "Fungsi skewX(), skewY(), skew(), dan matrix() untuk memiringkan serta menggabungkan transformasi 2D."
 ---
@@ -133,15 +133,32 @@ div {
 
 ## Security and Privacy
 
+- **Tampilan Elemen:** Transformasi hanya mengubah tampilan elemen dan tidak mengubah isi asli dokumen.
+- **Informasi Konten:** Jangan mengandalkan transformasi CSS untuk menyembunyikan informasi penting karena elemen tetap berada dalam dokumen.
+- **Keterbacaan:** Perhatikan kemiringan elemen agar teks dan informasi tetap mudah dibaca.
+- **Tampilan Responsif:** Sesuaikan transformasi dengan ukuran layar agar elemen tidak mengganggu tampilan halaman.
+
 ## Technical Summary
 
-Fungsi transformasi diterapkan melalui properti `transform` dan menjelaskan penggunaan fungsi transformasi CSS
+CSS Skew dan Matrix merupakan fungsi transformasi 2D yang digunakan untuk mengubah tampilan elemen. Fungsi `skewX()` digunakan untuk memiringkan elemen pada sumbu X, sedangkan `skewY()` pada sumbu Y. Fungsi `skew()` dapat memiringkan elemen pada kedua sumbu sekaligus. Untuk`matrix()` digunakan untuk menggabungkan beberapa transformasi 2D dalam enam nilai, yaitu scale, skew, dan translate. Semua fungsi tersebut diterapkan menggunakan properti `transform`.
 
 ## Spesifications
 
+- Bahasa pemrograman: CSS.
+- Jenis transformasi: 2D Transform.
+- Properti: `transform`.
+- Fungsi: `skewX()`, `skewY()`, `skew()`, dan `matrix()`.
+- Satuan sudut: `deg`.
+- Parameter matrix: 6 nilai.
+- Sumbu transformasi: X dan Y.
+
 ## Compability
 
-Pada sumber W3Schools yang digunakan, tidak terdapat pembahasan khusus mengenai kompatibilitas materi ini terhadap browser atau teknologi lain.
+| Teknologi | Keterangan |
+|---|---|
+| CSS | Menggunakan properti `transform` untuk menerapkan transformasi 2D. |
+| HTML | Transformasi diterapkan pada elemen HTML. |
+| Browser | Sumber W3Schools yang digunakan tidak mencantumkan rincian versi browser. |
 
 ## Reference
 
