@@ -1,14 +1,14 @@
 ---
-date: 2026-12-24 09:00:00+07:00
+date: 2026-12-27T09:00:00+07:00
 title: "CSS Border Images"
 group: "CSS"
-sorts: 26 
+sorts: 58 
 terms: "border-image"
 owner: Susilawati
 description: "Fungsi dan cara penggunaan border-image pada CSS untuk membuat bingkai elemen menggunakan gambar."
 ---
 
-# General
+## General
 CSS Border Images digunakan untuk menjadikan gambar sebagai bingkai atau garis tepi suatu elemen HTML. Biasanya, border dibuat menggunakan warna dan jenis garis, misalnya `border: 2px solid black;`. Dengan properti `border-image`, bingkai dapat menggunakan pola dari file gambar.
 
 ### Cara Kerja Border Image
@@ -31,7 +31,7 @@ W3Schools menekankan bahwa elemen perlu memiliki pengaturan `border` agar border
 ### Nilai Slice
 Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohnya, `30`, `50`, `20%`, dan `30%` mengambil bagian gambar dengan ukuran pemotongan berbeda. File gambar yang dirujuk juga harus tersedia pada lokasi yang benar.
 
-# Attributes
+## Attributes
 | Properti CSS | Fungsi |
 | --- | --- |
 | `border-image` | Mengatur gambar bingkai dalam satu penulisan singkat. |
@@ -43,7 +43,7 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 | `border` | Menentukan border dasar dan menyediakan ruang bagi gambar bingkai. |
 | `padding` | Memberi jarak antara isi elemen dan border. |
 
-# Example
+## Example
 ### Code Snippet 1: Border Image dengan Round
 
 ```html
@@ -121,24 +121,25 @@ Mengubah `border-image-slice` dapat mengubah hasil bingkai secara jelas. Contohn
 
 **Penjelasan:** Contoh ini memisahkan pengaturan sumber gambar, nilai potongan, dan cara pengulangan. Hasilnya mengikuti konsep yang sama dengan penulisan singkat `border-image: url("border.png") 30 round;`.
 
-# Security and Privacy
+## Security and Privacy
 `border-image` hanya mengatur tampilan bingkai, bukan keamanan data. Gunakan gambar dari sumber yang terpercaya dan perhatikan izin penggunaannya.
 
-# Technical Summary
+## Technical Summary
 `border-image` memungkinkan gambar dipakai sebagai bingkai elemen. Gambar dibagi menjadi sembilan bagian, lalu bagian tepinya dapat diulang atau direntangkan. Pengaturan utamanya mencakup sumber gambar, nilai pemotongan, lebar bingkai, perluasan, dan cara pengulangan.
 
-# Specifications
+## Spesifications
 - `border-image` adalah shorthand dari lima properti `border-image-*`.
 - `border-image-slice` dapat menggunakan angka atau persentase.
 - `round` mengulang gambar dengan penyesuaian ukuran, sedangkan `stretch` merentangkannya.
 - Elemen memerlukan pengaturan `border` yang sesuai agar gambar bingkai dapat terlihat.
 - File pada `url("border.png")` harus tersedia dan dapat diakses oleh halaman.
 
-# Compatibility
+## Compability
 | Teknologi | Keterangan |
 | --- | --- |
 | HTML | Menyediakan elemen yang diberi bingkai gambar. |
 | CSS | Mengatur gambar bingkai dengan `border-image` dan properti terkait. |
 
-# References
-W3Schools. (n.d.). *CSS Border Images*. https://www.w3schools.com/css/css3_border_images.asp
+## References
+W3Schools. (n.d.). CSS Border Images. Retrieved December 27, 2026, from https://www.w3schools.com/css/css3_border_images.asp
+
