@@ -1,9 +1,9 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "CSS Nested Counters"
 group: "CSS"
 sorts: 2
-terms: "programming"
+terms: "styling"
 owner: Salsabila Lutfiyah Azizah (1251170094-3C)
 description: "Transliterasi dan 5 contoh nested counters untuk penomoran bertingkat"
 ---
@@ -77,4 +77,4 @@ Setiap kali `counter-reset` muncul pada scope anak, browser membuat instans coun
 | Integrasi `::before` | Didukung | Didukung | Didukung | Memerlukan `content` |
 
 ## Reference
-CSS Nested Counters. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/css/css_counters_nested.asp
+CSS Nested Counters. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/css/css_counters_nested.asp
