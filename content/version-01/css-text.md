@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27T21:00:00+07:00
 title: "CSS TEXT"
 group: "CSS"
 sorts: 18
