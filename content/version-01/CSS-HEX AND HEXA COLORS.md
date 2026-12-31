@@ -111,12 +111,13 @@ HEX adalah format warna CSS yang menggunakan sistem hexadecimal dengan format en
 CSS juga mendukung bentuk singkat tiga digit kalo memenuhi ketentuan tertentu. HEXA menggunakan delapan digit dengan tambahan dua karakter untuk mengatur transparansi warna.
 
 ## Compatibility
-HEX dan HEXA bisa digunakan pada berbagai properti CSS untuk mengatur warna elemen halaman web.
-
-Beberapa properti yang mendukung penggunaan warna ini adalah `color`, `background-color`, dan `border-color`.
-
-Format HEX juga bisa digunakan pada elemen HTML kaya heading, paragraf, div, tombol, dan elemen lainnya. HEXA bisa digunakan ketika warna membutuhkan pengaturan transparansi.
-
+| No. | HEX dan HEXA bisa digunakan pada berbagai properti CSS untuk mengatur warna elemen halaman web |
+|---|---|
+| 1. | `color` |
+| 2. | `background-color` |
+| 3. | `border-color` |
+| 4. | Format HEX juga bisa digunakan pada elemen HTML kaya heading, paragraf, div, tombol, dan elemen lainnya. |
+| 5. | HEXA bisa digunakan ketika warna membutuhkan pengaturan transparansi. |
 ## Reference
 W3Schools. (n.d.). *CSS HEX and HEXA Colors*. Retrieved December 28, 2026, from https://www.w3schools.com/css/css_colors_hex.asp
 
