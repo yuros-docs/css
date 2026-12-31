@@ -157,11 +157,12 @@ HSL merupakan format warna CSS yang terdiri dari Hue, Saturation, dan Lightness.
 HSLA memiliki tambahan alpha channel yang digunakan untuk mengatur transparansi. Kedua format tersebut dapat digunakan untuk mengatur warna berbagai elemen pada halaman web.
 
 ## Compatibility
-HSL dan HSLA bisa digunakan bersama berbagai properti CSS untuk mengatur warna elemen pada halaman web.
-
-Keduanya bisa diterapkan pada properti `color` buat mengatur warna tulisan, `background-color` buat mengatur latar belakang, dan `border-color` buat mengatur warna garis tepi.
-
-HSL dan HSLA juga bisa digunakan pada berbagai elemen HTML seperti heading, paragraf, div, tombol, dan bagian halaman lainnya.
+| No. | HSL dan HSLA bisa digunakan bersama berbagai properti CSS untuk mengatur warna elemen pada halaman web |
+|---|---|
+| 1. | `color` buat mengatur warna tulisan |
+| 2. | `background-color` buat mengatur latar belakang |
+| 3. | `border-color` buat mengatur warna garis tepi |
+| 4. | HSL dan HSLA juga bisa digunakan pada berbagai elemen HTML seperti heading, paragraf, div, tombol, dan bagian halaman lainnya. |
 
 ## Reference
 W3Schools. (n.d.). *CSS HSL and HSLA Colors*. Retrieved December 28, 2026, from https://www.w3schools.com/css/css_colors_hsl.asp
