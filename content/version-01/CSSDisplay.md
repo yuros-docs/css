@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Display & Visibility"
 group: "CSS Layout"
 sorts: 7
-terms: "programing"
+terms: "styling"
 owner: Alif Aswangga Sasikirana Firas
 description: "Dokumentasi CSS Display dan Visibility (menyembunyikan elemen) beserta 5 contoh kode dan penjelasannya."
 ---
