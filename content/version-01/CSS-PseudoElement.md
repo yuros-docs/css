@@ -1,9 +1,9 @@
 ---
-date: 25-12-2026T09:00:00+07:00.
+date: 2026-12-25T09:00:00+07:00
 title: CSS Pseudo-Element
 group: CSS
 sorts: 5
-terms: programing
+terms: styling
 owner: Nabila Zahra
 description: Penjelasan CSS pseudo-element untuk teks dan konten beserta contohnya
 ---
