@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Position Offsets"
 group: "CSS Layout"
 sorts: 9
-terms: "programing"
+terms: "styling"
 owner: Alif Aswangga Sasikirana Firas
 description: "Dokumentasi CSS Position Offsets (top, right, bottom, left) beserta 5 contoh kode dan penjelasannya."
 ---
