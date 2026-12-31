@@ -3,8 +3,8 @@ date: 2026-12-24T09:00:00+07:00
 title: "CSS Max-width"
 group: "CSS Layout"
 sorts: 8
-terms: "programing"
-owner: your name
+terms: "styling"
+owner: Alif Aswangga
 description: "Dokumentasi CSS max-width untuk tata letak responsif beserta 5 contoh kode dan penjelasannya."
 ---
 
