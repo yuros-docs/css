@@ -1,9 +1,9 @@
 ---
-date: 25-12-2026T09:00:00+07:00.
+date: 2026-12-25T09:00:00+07:00
 title: CSS Opacity
 group: CSS
 sorts: 5
-terms: programing
+terms: styling
 owner: Nabila Zahra
 description: Penjelasan CSS opacity untuk transparansi gambar, kotak, dan warna latar beserta contohnya
 ---
