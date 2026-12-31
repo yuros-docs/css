@@ -90,7 +90,12 @@ tidak ditemukan
 RGB digunakan buat nentuin warna berdasarkan campuran merah, hijau, biru dengan nilai 0 sampe 255. RGBA punya fungsi yang sama, tapi ditambah alpha buat ngatur transparasi warna
 
 ## Compatibility
-RGB dan RGBA bisa digunain barengan di berbagai properti CSS buat ngatur tampilan web. Beberapa properti yang bisa digunain nilai warna RGB dan RGBA adalah 'color' buat warna teks, 'background color' buat latar belakang, dan 'border color' buat warga garis tepi. Keduanya juga dapat digunakan pada elemen HTML seperti heading, paragraf, div, tombol, dan bagian halaman lain
+| No. | RGB dan RGBA bisa digunain barengan di berbagai properti CSS buat ngatur tampilan web |
+|---|---|
+| 1. | `color` buat warna teks |
+| 2. | `background-color` buat latar belakang |
+| 3. | `border-color` buat warna garis tepi |
+| 4. | Keduanya juga dapat digunakan pada elemen HTML seperti heading, paragraf, div, tombol, dan bagian halaman lain |
 
 ## Reference
 W3Schools. (n.d.). *CSS RGB and RGBA Colors*. Retrieved December 28, 2026, from https://www.w3schools.com/css/css_colors_rgb.asp
